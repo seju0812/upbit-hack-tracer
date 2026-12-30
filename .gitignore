@@ -1,0 +1,15 @@
+# 가상환경과 실행하면 생기는 파일
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.log
+
+# 큰 원자료와 중간 자료
+data/
+*.parquet
+
+# 비밀번호나 키를 적는 파일
+.streamlit/secrets.toml
+.env

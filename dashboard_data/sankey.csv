@@ -1,0 +1,1136 @@
+rule,depth,level,source,target,source_name,target_name,source_kind,target_kind,eth,flows,single
+haircut,1,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+haircut,1,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120280.089249,1,1
+haircut,1,1,1,3,첫 지갑,0x9a20…920d,mid,mid,111009.961118,1,1
+haircut,1,1,1,4,첫 지갑,0x3408…973b,mid,mid,111009.934865,1,1
+haircut,2,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+haircut,2,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120280.089249,1,1
+haircut,2,1,1,3,첫 지갑,0x9a20…920d,mid,mid,111009.961118,1,1
+haircut,2,1,1,4,첫 지갑,0x3408…973b,mid,mid,111009.934865,1,1
+haircut,2,2,4,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.970373,1,1
+haircut,2,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.128135,1,1
+haircut,2,2,3,7,0x9a20…920d,0xf467…fe3f,mid,mid,60099.977541,1,1
+haircut,2,2,2,8,0xc7d6…229a,0xb3a9…a0a5,mid,mid,59175.958353,1,1
+haircut,2,2,3,9,0x9a20…920d,0x9409…48c5,mid,mid,50809.972712,1,1
+haircut,2,2,4,10,0x3408…973b,0x4d53…cace,mid,mid,49899.961878,1,1
+haircut,3,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+haircut,3,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120280.089249,1,1
+haircut,3,1,1,3,첫 지갑,0x9a20…920d,mid,mid,111009.961118,1,1
+haircut,3,1,1,4,첫 지갑,0x3408…973b,mid,mid,111009.934865,1,1
+haircut,3,2,4,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.970373,1,1
+haircut,3,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.128135,1,1
+haircut,3,2,3,7,0x9a20…920d,0xf467…fe3f,mid,mid,60099.977541,1,1
+haircut,3,2,2,8,0xc7d6…229a,0xb3a9…a0a5,mid,mid,59175.958353,1,1
+haircut,3,2,3,9,0x9a20…920d,0x9409…48c5,mid,mid,50809.972712,1,1
+haircut,3,2,4,10,0x3408…973b,0x4d53…cace,mid,mid,49899.961878,1,1
+haircut,3,3,5,11,0xf52b…c8f5,그 외,mid,mid,28006.985199,3,0
+haircut,3,3,7,11,0xf467…fe3f,그 외,mid,mid,24797.964009,4,0
+haircut,3,3,10,11,0x4d53…cace,그 외,mid,mid,23898.983243,3,0
+haircut,3,3,9,11,0x9409…48c5,그 외,mid,mid,17718.080007,2,0
+haircut,3,3,7,12,0xf467…fe3f,0x1195…9682,mid,mid,16000.988093,1,1
+haircut,3,3,6,13,0xeed2…887f,0x4724…5c46,mid,mid,14999.984401,1,1
+haircut,3,3,10,14,0x4d53…cace,0xebec…0b00,mid,mid,14999.983322,1,1
+haircut,3,3,7,15,0xf467…fe3f,0xc0f1…2ed3,mid,mid,11009.9957,1,1
+haircut,3,3,9,16,0x9409…48c5,0x86ba…d3fe,mid,mid,11000.995369,1,1
+haircut,3,3,9,17,0x9409…48c5,0x8b1b…728f,mid,mid,11000.995369,1,1
+haircut,3,3,9,18,0x9409…48c5,0x1f4b…6e46,mid,mid,11000.995369,1,1
+haircut,3,3,7,19,0xf467…fe3f,0xbdd0…63a1,mid,mid,11000.995295,1,1
+haircut,3,3,6,20,0xeed2…887f,0x99c1…1854,mid,mid,11000.992077,1,1
+haircut,3,3,6,21,0xeed2…887f,0x82ef…551d,mid,mid,11000.992077,1,1
+haircut,3,3,6,22,0xeed2…887f,0x90c3…5628,mid,mid,11000.992077,1,1
+haircut,3,3,6,23,0xeed2…887f,0x38d8…a525,mid,mid,11000.992077,1,1
+haircut,3,3,8,24,0xb3a9…a0a5,0x8bc8…b855,mid,mid,11000.99204,1,1
+haircut,3,3,8,25,0xb3a9…a0a5,0xdf27…6222,mid,mid,11000.99204,1,1
+haircut,3,3,8,26,0xb3a9…a0a5,0x4e71…14e8,mid,mid,11000.99204,1,1
+haircut,3,3,8,27,0xb3a9…a0a5,0x73d7…40bc,mid,mid,11000.99204,1,1
+haircut,3,3,5,28,0xf52b…c8f5,0xb30c…3830,mid,mid,11000.991397,1,1
+haircut,3,3,5,29,0xf52b…c8f5,0xf3fc…a421,mid,mid,11000.991397,1,1
+haircut,3,3,5,30,0xf52b…c8f5,0x1998…3dea,mid,mid,11000.991397,1,1
+haircut,3,3,10,31,0x4d53…cace,0xe0ed…480f,mid,mid,11000.991154,1,1
+haircut,3,3,8,13,0xb3a9…a0a5,0x4724…5c46,mid,mid,9999.988057,1,0
+haircut,3,3,8,11,0xb3a9…a0a5,그 외,mid,mid,3149.996238,1,0
+haircut,3,3,6,11,0xeed2…887f,그 외,mid,mid,2000.165054,1,0
+haircut,4,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+haircut,4,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120280.089249,1,1
+haircut,4,1,1,3,첫 지갑,0x9a20…920d,mid,mid,111009.961118,1,1
+haircut,4,1,1,4,첫 지갑,0x3408…973b,mid,mid,111009.934865,1,1
+haircut,4,2,4,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.970373,1,1
+haircut,4,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.128135,1,1
+haircut,4,2,3,7,0x9a20…920d,0xf467…fe3f,mid,mid,60099.977541,1,1
+haircut,4,2,2,8,0xc7d6…229a,0xb3a9…a0a5,mid,mid,59175.958353,1,1
+haircut,4,2,3,9,0x9a20…920d,0x9409…48c5,mid,mid,50809.972712,1,1
+haircut,4,2,4,10,0x3408…973b,0x4d53…cace,mid,mid,49899.961878,1,1
+haircut,4,3,5,11,0xf52b…c8f5,그 외,mid,mid,39007.976596,4,0
+haircut,4,3,8,11,0xb3a9…a0a5,그 외,mid,mid,25151.980318,3,0
+haircut,4,3,6,11,0xeed2…887f,그 외,mid,mid,24002.149207,3,0
+haircut,4,3,10,11,0x4d53…cace,그 외,mid,mid,23898.983243,3,0
+haircut,4,3,7,11,0xf467…fe3f,그 외,mid,mid,22001.991404,3,0
+haircut,4,3,7,12,0xf467…fe3f,0x1195…9682,mid,mid,16000.988093,1,1
+haircut,4,3,6,13,0xeed2…887f,0x4724…5c46,mid,mid,14999.984401,1,1
+haircut,4,3,10,14,0x4d53…cace,0xebec…0b00,mid,mid,14999.983322,1,1
+haircut,4,3,7,15,0xf467…fe3f,0xc0f1…2ed3,mid,mid,11009.9957,1,1
+haircut,4,3,9,16,0x9409…48c5,0x86ba…d3fe,mid,mid,11000.995369,1,1
+haircut,4,3,9,17,0x9409…48c5,0x8b1b…728f,mid,mid,11000.995369,1,1
+haircut,4,3,9,18,0x9409…48c5,0x1f4b…6e46,mid,mid,11000.995369,1,1
+haircut,4,3,7,19,0xf467…fe3f,0xbdd0…63a1,mid,mid,11000.995295,1,1
+haircut,4,3,6,20,0xeed2…887f,0x99c1…1854,mid,mid,11000.992077,1,1
+haircut,4,3,6,21,0xeed2…887f,0x82ef…551d,mid,mid,11000.992077,1,1
+haircut,4,3,8,22,0xb3a9…a0a5,0x8bc8…b855,mid,mid,11000.99204,1,0
+haircut,4,3,8,23,0xb3a9…a0a5,0xdf27…6222,mid,mid,11000.99204,1,0
+haircut,4,3,5,24,0xf52b…c8f5,0xf3fc…a421,mid,mid,11000.991397,1,0
+haircut,4,3,5,25,0xf52b…c8f5,0x1998…3dea,mid,mid,11000.991397,1,0
+haircut,4,3,10,26,0x4d53…cace,0x519a…ff27,mid,mid,11000.991154,1,0
+haircut,4,3,9,27,0x9409…48c5,0x32eb…0307,mid,mid,10010.095786,1,0
+haircut,4,3,8,13,0xb3a9…a0a5,0x4724…5c46,mid,mid,9999.988057,1,0
+haircut,4,3,9,28,0x9409…48c5,0x757c…51b1,mid,mid,7707.984221,1,0
+haircut,4,3,7,28,0xf467…fe3f,0x757c…51b1,mid,mid,2795.972605,1,0
+haircut,4,4,11,29,그 외,그 외,mid,mid,109371.01563,62,0
+haircut,4,4,14,29,0xebec…0b00,그 외,mid,mid,29000.964766,13,0
+haircut,4,4,13,29,0x4724…5c46,그 외,mid,mid,24999.970736,5,0
+haircut,4,4,17,29,0x8b1b…728f,그 외,mid,mid,11005.99758,2,0
+haircut,4,4,15,29,0xc0f1…2ed3,그 외,mid,mid,11001.994604,2,0
+haircut,4,4,16,29,0x86ba…d3fe,그 외,mid,mid,11000.994067,3,0
+haircut,4,4,23,30,0xdf27…6222,0xcfaa…6602,mid,mid,11000.990885,1,1
+haircut,4,4,25,31,0x1998…3dea,0xc95a…c203,mid,mid,11000.990305,1,1
+haircut,4,4,26,32,0x519a…ff27,0x72fc…96df,mid,mid,11000.989915,1,1
+haircut,4,4,20,33,0x99c1…1854,0x7a98…2669,mid,mid,10949.985942,1,1
+haircut,4,4,12,34,0x1195…9682,0x934e…15db,mid,mid,10401.985887,1,1
+haircut,4,4,22,33,0x8bc8…b855,0x7a98…2669,mid,mid,10249.987728,1,1
+haircut,4,4,19,29,0xbdd0…63a1,그 외,mid,mid,10009.995719,2,0
+haircut,4,4,11,35,그 외,0x7cf9…cbdd,mid,mid,10000.992049,2,0
+haircut,4,4,24,35,0xf3fc…a421,0x7cf9…cbdd,mid,mid,9999.99218,1,1
+haircut,4,4,24,31,0xf3fc…a421,0xc95a…c203,mid,mid,8121.693909,1,1
+haircut,4,4,28,36,0x757c…51b1,0x111f…798a,mid,mid,7707.983822,1,1
+haircut,4,4,27,37,0x32eb…0307,0xf920…5d35,mid,mid,6999.997053,1,1
+haircut,4,4,11,30,그 외,0xcfaa…6602,mid,mid,5995.995298,1,0
+haircut,4,4,12,29,0x1195…9682,그 외,mid,mid,5004.997856,1,0
+haircut,4,4,27,29,0x32eb…0307,그 외,mid,mid,2999.998737,1,0
+haircut,4,4,28,29,0x757c…51b1,그 외,mid,mid,2795.972185,1,0
+haircut,4,4,18,29,0x1f4b…6e46,그 외,mid,mid,999.999579,1,0
+haircut,5,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+haircut,5,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120280.089249,1,1
+haircut,5,1,1,3,첫 지갑,0x9a20…920d,mid,mid,111009.961118,1,1
+haircut,5,1,1,4,첫 지갑,0x3408…973b,mid,mid,111009.934865,1,1
+haircut,5,2,4,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.970373,1,1
+haircut,5,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.128135,1,1
+haircut,5,2,3,7,0x9a20…920d,0xf467…fe3f,mid,mid,60099.977541,1,1
+haircut,5,2,2,8,0xc7d6…229a,0xb3a9…a0a5,mid,mid,59175.958353,1,1
+haircut,5,2,3,9,0x9a20…920d,0x9409…48c5,mid,mid,50809.972712,1,1
+haircut,5,2,4,10,0x3408…973b,0x4d53…cace,mid,mid,49899.961878,1,1
+haircut,5,3,5,11,0xf52b…c8f5,그 외,mid,mid,39007.976596,4,0
+haircut,5,3,7,11,0xf467…fe3f,그 외,mid,mid,35798.959304,5,0
+haircut,5,3,6,11,0xeed2…887f,그 외,mid,mid,35003.141284,4,0
+haircut,5,3,8,11,0xb3a9…a0a5,그 외,mid,mid,25151.980318,3,0
+haircut,5,3,10,11,0x4d53…cace,그 외,mid,mid,23898.983243,3,0
+haircut,5,3,9,11,0x9409…48c5,그 외,mid,mid,17718.080007,2,0
+haircut,5,3,7,12,0xf467…fe3f,0x1195…9682,mid,mid,16000.988093,1,1
+haircut,5,3,6,13,0xeed2…887f,0x4724…5c46,mid,mid,14999.984401,1,1
+haircut,5,3,10,14,0x4d53…cace,0xebec…0b00,mid,mid,14999.983322,1,1
+haircut,5,3,7,15,0xf467…fe3f,0xc0f1…2ed3,mid,mid,11009.9957,1,1
+haircut,5,3,9,16,0x9409…48c5,0x86ba…d3fe,mid,mid,11000.995369,1,1
+haircut,5,3,9,17,0x9409…48c5,0x8b1b…728f,mid,mid,11000.995369,1,1
+haircut,5,3,9,18,0x9409…48c5,0x1f4b…6e46,mid,mid,11000.995369,1,1
+haircut,5,3,6,19,0xeed2…887f,0x99c1…1854,mid,mid,11000.992077,1,0
+haircut,5,3,8,20,0xb3a9…a0a5,0x8bc8…b855,mid,mid,11000.99204,1,0
+haircut,5,3,8,21,0xb3a9…a0a5,0xdf27…6222,mid,mid,11000.99204,1,0
+haircut,5,3,5,22,0xf52b…c8f5,0xf3fc…a421,mid,mid,11000.991397,1,0
+haircut,5,3,5,23,0xf52b…c8f5,0x1998…3dea,mid,mid,11000.991397,1,0
+haircut,5,3,10,24,0x4d53…cace,0x519a…ff27,mid,mid,11000.991154,1,0
+haircut,5,3,8,13,0xb3a9…a0a5,0x4724…5c46,mid,mid,9999.988057,1,0
+haircut,5,4,11,25,그 외,그 외,mid,mid,127171.9834,66,0
+haircut,5,4,14,25,0xebec…0b00,그 외,mid,mid,23999.971571,12,0
+haircut,5,4,13,25,0x4724…5c46,그 외,mid,mid,17999.978457,4,0
+haircut,5,4,17,25,0x8b1b…728f,그 외,mid,mid,11005.99758,2,0
+haircut,5,4,15,25,0xc0f1…2ed3,그 외,mid,mid,11001.994604,2,0
+haircut,5,4,16,25,0x86ba…d3fe,그 외,mid,mid,11000.994067,3,0
+haircut,5,4,21,26,0xdf27…6222,0xcfaa…6602,mid,mid,11000.990885,1,1
+haircut,5,4,23,27,0x1998…3dea,0xc95a…c203,mid,mid,11000.990305,1,1
+haircut,5,4,24,28,0x519a…ff27,0x72fc…96df,mid,mid,11000.989915,1,1
+haircut,5,4,19,29,0x99c1…1854,0x7a98…2669,mid,mid,10949.985942,1,1
+haircut,5,4,12,30,0x1195…9682,0x934e…15db,mid,mid,10401.985887,1,1
+haircut,5,4,20,29,0x8bc8…b855,0x7a98…2669,mid,mid,10249.987728,1,1
+haircut,5,4,11,31,그 외,0x7cf9…cbdd,mid,mid,10000.992049,2,0
+haircut,5,4,22,31,0xf3fc…a421,0x7cf9…cbdd,mid,mid,9999.99218,1,1
+haircut,5,4,22,27,0xf3fc…a421,0xc95a…c203,mid,mid,8121.693909,1,0
+haircut,5,4,11,32,그 외,0x111f…798a,mid,mid,7707.983822,1,0
+haircut,5,4,13,33,0x4724…5c46,0x0716…1b90,mid,mid,6999.992279,1,0
+haircut,5,4,11,26,그 외,0xcfaa…6602,mid,mid,5995.995298,1,0
+haircut,5,4,12,25,0x1195…9682,그 외,mid,mid,5004.997856,1,0
+haircut,5,4,11,34,그 외,0x2bae…0f80,mid,mid,5004.995924,1,0
+haircut,5,4,14,35,0xebec…0b00,0x83ea…0d4f,mid,mid,5000.993195,1,0
+haircut,5,4,18,25,0x1f4b…6e46,그 외,mid,mid,999.999579,1,0
+haircut,5,5,25,36,그 외,그 외,mid,mid,188307.906594,171,0
+haircut,5,5,29,36,0x7a98…2669,그 외,mid,mid,21199.956051,14,0
+haircut,5,5,27,36,0xc95a…c203,그 외,mid,mid,19122.678686,18,0
+haircut,5,5,26,36,0xcfaa…6602,그 외,mid,mid,11000.989331,4,0
+haircut,5,5,30,36,0x934e…15db,그 외,mid,mid,10401.984186,5,0
+haircut,5,5,28,37,0x72fc…96df,0x3927…2cb1,mid,mid,7800.988978,1,1
+haircut,5,5,32,38,0x111f…798a,0xf1d6…d405,mid,mid,7707.983423,1,1
+haircut,5,5,31,36,0x7cf9…cbdd,그 외,mid,mid,7301.324243,9,0
+haircut,5,5,33,39,0x0716…1b90,0xa7f8…c304,mid,mid,6999.991838,1,1
+haircut,5,5,26,40,0xcfaa…6602,0x18a2…6042,mid,mid,5995.995025,1,1
+haircut,5,5,34,41,0x2bae…0f80,0x1df4…7ece,mid,mid,5004.995252,1,1
+haircut,5,5,35,42,0x83ea…0d4f,0xcf33…bfbe,mid,mid,5000.992775,1,1
+haircut,5,5,28,36,0x72fc…96df,그 외,mid,mid,3200.497136,2,0
+haircut,6,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+haircut,6,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120280.089249,1,1
+haircut,6,1,1,3,첫 지갑,0x9a20…920d,mid,mid,111009.961118,1,1
+haircut,6,1,1,4,첫 지갑,0x3408…973b,mid,mid,111009.934865,1,1
+haircut,6,2,4,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.970373,1,1
+haircut,6,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.128135,1,1
+haircut,6,2,3,7,0x9a20…920d,0xf467…fe3f,mid,mid,60099.977541,1,1
+haircut,6,2,2,8,0xc7d6…229a,0xb3a9…a0a5,mid,mid,59175.958353,1,1
+haircut,6,2,3,9,0x9a20…920d,0x9409…48c5,mid,mid,50809.972712,1,1
+haircut,6,2,4,10,0x3408…973b,0x4d53…cace,mid,mid,49899.961878,1,1
+haircut,6,3,5,11,0xf52b…c8f5,그 외,mid,mid,50008.967993,5,0
+haircut,6,3,9,11,0x9409…48c5,그 외,mid,mid,39720.070745,4,0
+haircut,6,3,8,11,0xb3a9…a0a5,그 외,mid,mid,36152.972359,4,0
+haircut,6,3,7,11,0xf467…fe3f,그 외,mid,mid,35798.959304,5,0
+haircut,6,3,6,11,0xeed2…887f,그 외,mid,mid,35003.141284,4,0
+haircut,6,3,10,11,0x4d53…cace,그 외,mid,mid,23898.983243,3,0
+haircut,6,3,7,12,0xf467…fe3f,0x1195…9682,mid,mid,16000.988093,1,1
+haircut,6,3,6,13,0xeed2…887f,0x4724…5c46,mid,mid,14999.984401,1,1
+haircut,6,3,10,14,0x4d53…cace,0xebec…0b00,mid,mid,14999.983322,1,1
+haircut,6,3,7,15,0xf467…fe3f,0xc0f1…2ed3,mid,mid,11009.9957,1,1
+haircut,6,3,9,16,0x9409…48c5,0x86ba…d3fe,mid,mid,11000.995369,1,1
+haircut,6,3,6,17,0xeed2…887f,0x99c1…1854,mid,mid,11000.992077,1,0
+haircut,6,3,8,18,0xb3a9…a0a5,0xdf27…6222,mid,mid,11000.99204,1,0
+haircut,6,3,5,19,0xf52b…c8f5,0x1998…3dea,mid,mid,11000.991397,1,0
+haircut,6,3,10,20,0x4d53…cace,0x519a…ff27,mid,mid,11000.991154,1,0
+haircut,6,3,8,13,0xb3a9…a0a5,0x4724…5c46,mid,mid,9999.988057,1,0
+haircut,6,4,11,21,그 외,그 외,mid,mid,159178.964788,72,0
+haircut,6,4,14,21,0xebec…0b00,그 외,mid,mid,29000.964766,13,0
+haircut,6,4,13,21,0x4724…5c46,그 외,mid,mid,17999.978457,4,0
+haircut,6,4,15,21,0xc0f1…2ed3,그 외,mid,mid,11001.994604,2,0
+haircut,6,4,16,21,0x86ba…d3fe,그 외,mid,mid,11000.994067,3,0
+haircut,6,4,18,22,0xdf27…6222,0xcfaa…6602,mid,mid,11000.990885,1,1
+haircut,6,4,19,23,0x1998…3dea,0xc95a…c203,mid,mid,11000.990305,1,1
+haircut,6,4,20,24,0x519a…ff27,0x72fc…96df,mid,mid,11000.989915,1,1
+haircut,6,4,17,25,0x99c1…1854,0x7a98…2669,mid,mid,10949.985942,1,1
+haircut,6,4,12,26,0x1195…9682,0x934e…15db,mid,mid,10401.985887,1,1
+haircut,6,4,11,25,그 외,0x7a98…2669,mid,mid,10249.987728,1,0
+haircut,6,4,11,23,그 외,0xc95a…c203,mid,mid,8121.693909,1,0
+haircut,6,4,11,27,그 외,0x111f…798a,mid,mid,7707.983822,1,0
+haircut,6,4,13,28,0x4724…5c46,0x0716…1b90,mid,mid,6999.992279,1,0
+haircut,6,4,11,22,그 외,0xcfaa…6602,mid,mid,5995.995298,1,0
+haircut,6,4,12,21,0x1195…9682,그 외,mid,mid,5004.997856,1,0
+haircut,6,4,11,29,그 외,0x2bae…0f80,mid,mid,5004.995924,1,0
+haircut,6,5,21,30,그 외,그 외,mid,mid,196110.225506,180,0
+haircut,6,5,25,30,0x7a98…2669,그 외,mid,mid,21199.956051,14,0
+haircut,6,5,23,30,0xc95a…c203,그 외,mid,mid,15122.684077,17,0
+haircut,6,5,24,31,0x72fc…96df,0x3927…2cb1,mid,mid,7800.988978,1,1
+haircut,6,5,27,32,0x111f…798a,0xf1d6…d405,mid,mid,7707.983423,1,1
+haircut,6,5,22,30,0xcfaa…6602,그 외,mid,mid,6999.995335,3,0
+haircut,6,5,28,33,0x0716…1b90,0xa7f8…c304,mid,mid,6999.991838,1,1
+haircut,6,5,22,34,0xcfaa…6602,0x18a2…6042,mid,mid,5995.995025,1,1
+haircut,6,5,26,30,0x934e…15db,그 외,mid,mid,5401.991552,4,0
+haircut,6,5,29,35,0x2bae…0f80,0x1df4…7ece,mid,mid,5004.995252,1,1
+haircut,6,5,26,36,0x934e…15db,0x3ddf…3507,mid,mid,4999.992633,1,0
+haircut,6,5,21,37,그 외,0xf770…576f,mid,mid,4499.998106,1,0
+haircut,6,5,22,38,0xcfaa…6602,0x2a7c…3f8e,mid,mid,4000.993996,1,0
+haircut,6,5,23,39,0xc95a…c203,0x5a07…c8bf,mid,mid,3999.994609,1,0
+haircut,6,5,24,30,0x72fc…96df,그 외,mid,mid,3200.497136,2,0
+haircut,6,6,30,40,그 외,그 외,mid,mid,164472.204912,841,0
+haircut,6,6,31,40,0x3927…2cb1,그 외,mid,mid,7800.986668,6,0
+haircut,6,6,34,41,0x18a2…6042,0x86c6…d1bf,mid,mid,5995.994752,1,1
+haircut,6,6,30,42,그 외,0x245a…bc98,mid,mid,5401.990103,4,0
+haircut,6,6,35,40,0x1df4…7ece,그 외,mid,mid,5004.992858,6,0
+haircut,6,6,36,42,0x3ddf…3507,0x245a…bc98,mid,mid,4999.992381,1,1
+haircut,6,6,38,43,0x2a7c…3f8e,0xad3c…a57c,mid,mid,4000.993744,1,1
+haircut,6,6,37,44,0xf770…576f,0x848e…0500,mid,mid,3999.996447,1,1
+haircut,6,6,39,45,0x5a07…c8bf,0xf94b…a532,mid,mid,3999.994273,1,1
+haircut,6,6,37,40,0xf770…576f,그 외,mid,mid,500.000714,1,0
+haircut,6,6,30,46,그 외,그 외 큰 주소,mid,hub,118.399177,5,0
+haircut,7,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+haircut,7,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120280.089249,1,1
+haircut,7,1,1,3,첫 지갑,0x9a20…920d,mid,mid,111009.961118,1,1
+haircut,7,1,1,4,첫 지갑,0x3408…973b,mid,mid,111009.934865,1,1
+haircut,7,2,4,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.970373,1,1
+haircut,7,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.128135,1,1
+haircut,7,2,3,7,0x9a20…920d,0xf467…fe3f,mid,mid,60099.977541,1,1
+haircut,7,2,2,8,0xc7d6…229a,0xb3a9…a0a5,mid,mid,59175.958353,1,1
+haircut,7,2,3,9,0x9a20…920d,0x9409…48c5,mid,mid,50809.972712,1,1
+haircut,7,2,4,10,0x3408…973b,0x4d53…cace,mid,mid,49899.961878,1,0
+haircut,7,3,5,11,0xf52b…c8f5,그 외,mid,mid,50008.967993,5,0
+haircut,7,3,9,11,0x9409…48c5,그 외,mid,mid,39720.070745,4,0
+haircut,7,3,8,11,0xb3a9…a0a5,그 외,mid,mid,36152.972359,4,0
+haircut,7,3,7,11,0xf467…fe3f,그 외,mid,mid,35798.959304,5,0
+haircut,7,3,6,11,0xeed2…887f,그 외,mid,mid,35003.141284,4,0
+haircut,7,3,10,11,0x4d53…cace,그 외,mid,mid,23898.983243,3,0
+haircut,7,3,7,12,0xf467…fe3f,0x1195…9682,mid,mid,16000.988093,1,1
+haircut,7,3,6,13,0xeed2…887f,0x4724…5c46,mid,mid,14999.984401,1,1
+haircut,7,3,10,14,0x4d53…cace,0xebec…0b00,mid,mid,14999.983322,1,1
+haircut,7,3,7,15,0xf467…fe3f,0xc0f1…2ed3,mid,mid,11009.9957,1,1
+haircut,7,3,9,16,0x9409…48c5,0x86ba…d3fe,mid,mid,11000.995369,1,1
+haircut,7,3,6,17,0xeed2…887f,0x99c1…1854,mid,mid,11000.992077,1,0
+haircut,7,3,8,18,0xb3a9…a0a5,0xdf27…6222,mid,mid,11000.99204,1,0
+haircut,7,3,5,19,0xf52b…c8f5,0x1998…3dea,mid,mid,11000.991397,1,0
+haircut,7,3,10,20,0x4d53…cace,0x519a…ff27,mid,mid,11000.991154,1,0
+haircut,7,3,8,13,0xb3a9…a0a5,0x4724…5c46,mid,mid,9999.988057,1,0
+haircut,7,4,11,21,그 외,그 외,mid,mid,164183.960711,73,0
+haircut,7,4,14,21,0xebec…0b00,그 외,mid,mid,29000.964766,13,0
+haircut,7,4,13,21,0x4724…5c46,그 외,mid,mid,17999.978457,4,0
+haircut,7,4,12,21,0x1195…9682,그 외,mid,mid,15406.983743,2,0
+haircut,7,4,15,21,0xc0f1…2ed3,그 외,mid,mid,11001.994604,2,0
+haircut,7,4,16,21,0x86ba…d3fe,그 외,mid,mid,11000.994067,3,0
+haircut,7,4,18,22,0xdf27…6222,0xcfaa…6602,mid,mid,11000.990885,1,1
+haircut,7,4,19,23,0x1998…3dea,0xc95a…c203,mid,mid,11000.990305,1,1
+haircut,7,4,20,24,0x519a…ff27,0x72fc…96df,mid,mid,11000.989915,1,1
+haircut,7,4,17,25,0x99c1…1854,0x7a98…2669,mid,mid,10949.985942,1,1
+haircut,7,4,11,25,그 외,0x7a98…2669,mid,mid,10249.987728,1,0
+haircut,7,4,11,23,그 외,0xc95a…c203,mid,mid,8121.693909,1,0
+haircut,7,4,11,26,그 외,0x111f…798a,mid,mid,7707.983822,1,0
+haircut,7,4,13,27,0x4724…5c46,0x0716…1b90,mid,mid,6999.992279,1,0
+haircut,7,4,11,22,그 외,0xcfaa…6602,mid,mid,5995.995298,1,0
+haircut,7,5,21,28,그 외,그 외,mid,mid,206517.21231,185,0
+haircut,7,5,25,28,0x7a98…2669,그 외,mid,mid,21199.956051,14,0
+haircut,7,5,23,28,0xc95a…c203,그 외,mid,mid,19122.678686,18,0
+haircut,7,5,24,29,0x72fc…96df,0x3927…2cb1,mid,mid,7800.988978,1,1
+haircut,7,5,26,30,0x111f…798a,0xf1d6…d405,mid,mid,7707.983423,1,1
+haircut,7,5,22,28,0xcfaa…6602,그 외,mid,mid,6999.995335,3,0
+haircut,7,5,27,31,0x0716…1b90,0xa7f8…c304,mid,mid,6999.991838,1,1
+haircut,7,5,22,32,0xcfaa…6602,0x18a2…6042,mid,mid,5995.995025,1,1
+haircut,7,5,21,33,그 외,0x3ddf…3507,mid,mid,4999.992633,1,0
+haircut,7,5,21,34,그 외,0xf770…576f,mid,mid,4499.998106,1,0
+haircut,7,5,22,35,0xcfaa…6602,0x2a7c…3f8e,mid,mid,4000.993996,1,0
+haircut,7,5,24,28,0x72fc…96df,그 외,mid,mid,3200.497136,2,0
+haircut,7,6,28,36,그 외,그 외,mid,mid,145376.311595,826,0
+haircut,7,6,28,37,그 외,0x34c9…416e,mid,mid,21200.887445,15,0
+haircut,7,6,29,36,0x3927…2cb1,그 외,mid,mid,7800.986668,6,0
+haircut,7,6,28,38,그 외,0xa337…a1b9,mid,mid,6899.993003,7,0
+haircut,7,6,32,39,0x18a2…6042,0x86c6…d1bf,mid,mid,5995.994752,1,1
+haircut,7,6,28,40,그 외,0x245a…bc98,mid,mid,5401.990103,4,0
+haircut,7,6,33,40,0x3ddf…3507,0x245a…bc98,mid,mid,4999.992381,1,1
+haircut,7,6,35,41,0x2a7c…3f8e,0xad3c…a57c,mid,mid,4000.993744,1,1
+haircut,7,6,34,42,0xf770…576f,0x848e…0500,mid,mid,3999.996447,1,1
+haircut,7,6,34,36,0xf770…576f,그 외,mid,mid,500.000714,1,0
+haircut,7,6,28,43,그 외,그 외 큰 주소,mid,hub,118.399177,5,0
+haircut,7,7,36,44,그 외,그 외,mid,mid,125953.634419,1190,0
+haircut,7,7,38,45,0xa337…a1b9,0x07fe…5657,mid,mid,6899.992843,1,1
+haircut,7,7,40,44,0x245a…bc98,그 외,mid,mid,6094.759254,34,0
+haircut,7,7,37,46,0x34c9…416e,0x267d…d6e2,mid,mid,4249.378967,1,1
+haircut,7,7,41,47,0xad3c…a57c,0x7c35…1110,mid,mid,4000.993492,1,1
+haircut,7,7,42,48,0x848e…0500,0xccbf…03b5,mid,mid,3999.995964,1,1
+haircut,7,7,37,44,0x34c9…416e,그 외,mid,mid,2871.85417,78,0
+haircut,7,7,36,46,그 외,0x267d…d6e2,mid,mid,788.489175,1,0
+haircut,7,7,36,49,그 외,그 외 큰 주소,mid,hub,120.949966,3,0
+haircut,8,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+haircut,8,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120280.089249,1,1
+haircut,8,1,1,3,첫 지갑,0x9a20…920d,mid,mid,111009.961118,1,1
+haircut,8,1,1,4,첫 지갑,0x3408…973b,mid,mid,111009.934865,1,1
+haircut,8,2,4,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.970373,1,1
+haircut,8,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.128135,1,1
+haircut,8,2,3,7,0x9a20…920d,0xf467…fe3f,mid,mid,60099.977541,1,1
+haircut,8,2,2,8,0xc7d6…229a,0xb3a9…a0a5,mid,mid,59175.958353,1,1
+haircut,8,2,3,9,0x9a20…920d,그 외,mid,mid,50809.972712,1,0
+haircut,8,2,4,10,0x3408…973b,0x4d53…cace,mid,mid,49899.961878,1,0
+haircut,8,3,9,11,그 외,그 외,mid,mid,50721.066114,5,0
+haircut,8,3,5,11,0xf52b…c8f5,그 외,mid,mid,50008.967993,5,0
+haircut,8,3,8,11,0xb3a9…a0a5,그 외,mid,mid,36152.972359,4,0
+haircut,8,3,7,11,0xf467…fe3f,그 외,mid,mid,35798.959304,5,0
+haircut,8,3,6,11,0xeed2…887f,그 외,mid,mid,35003.141284,4,0
+haircut,8,3,10,11,0x4d53…cace,그 외,mid,mid,23898.983243,3,0
+haircut,8,3,7,12,0xf467…fe3f,0x1195…9682,mid,mid,16000.988093,1,1
+haircut,8,3,6,13,0xeed2…887f,0x4724…5c46,mid,mid,14999.984401,1,1
+haircut,8,3,10,14,0x4d53…cace,0xebec…0b00,mid,mid,14999.983322,1,1
+haircut,8,3,7,15,0xf467…fe3f,0xc0f1…2ed3,mid,mid,11009.9957,1,1
+haircut,8,3,6,16,0xeed2…887f,0x99c1…1854,mid,mid,11000.992077,1,0
+haircut,8,3,8,17,0xb3a9…a0a5,0xdf27…6222,mid,mid,11000.99204,1,0
+haircut,8,3,5,18,0xf52b…c8f5,0x1998…3dea,mid,mid,11000.991397,1,0
+haircut,8,3,10,19,0x4d53…cace,0x519a…ff27,mid,mid,11000.991154,1,0
+haircut,8,3,8,13,0xb3a9…a0a5,0x4724…5c46,mid,mid,9999.988057,1,0
+haircut,8,4,11,20,그 외,그 외,mid,mid,175184.954778,76,0
+haircut,8,4,14,20,0xebec…0b00,그 외,mid,mid,29000.964766,13,0
+haircut,8,4,13,20,0x4724…5c46,그 외,mid,mid,17999.978457,4,0
+haircut,8,4,12,20,0x1195…9682,그 외,mid,mid,15406.983743,2,0
+haircut,8,4,15,20,0xc0f1…2ed3,그 외,mid,mid,11001.994604,2,0
+haircut,8,4,17,21,0xdf27…6222,0xcfaa…6602,mid,mid,11000.990885,1,1
+haircut,8,4,18,22,0x1998…3dea,0xc95a…c203,mid,mid,11000.990305,1,1
+haircut,8,4,19,23,0x519a…ff27,0x72fc…96df,mid,mid,11000.989915,1,1
+haircut,8,4,16,24,0x99c1…1854,0x7a98…2669,mid,mid,10949.985942,1,1
+haircut,8,4,11,24,그 외,0x7a98…2669,mid,mid,10249.987728,1,0
+haircut,8,4,11,22,그 외,0xc95a…c203,mid,mid,8121.693909,1,0
+haircut,8,4,11,25,그 외,0x111f…798a,mid,mid,7707.983822,1,0
+haircut,8,4,13,26,0x4724…5c46,0x0716…1b90,mid,mid,6999.992279,1,0
+haircut,8,4,11,21,그 외,0xcfaa…6602,mid,mid,5995.995298,1,0
+haircut,8,5,20,27,그 외,그 외,mid,mid,206517.21231,185,0
+haircut,8,5,24,27,0x7a98…2669,그 외,mid,mid,21199.956051,14,0
+haircut,8,5,22,27,0xc95a…c203,그 외,mid,mid,19122.678686,18,0
+haircut,8,5,23,28,0x72fc…96df,0x3927…2cb1,mid,mid,7800.988978,1,1
+haircut,8,5,25,29,0x111f…798a,0xf1d6…d405,mid,mid,7707.983423,1,1
+haircut,8,5,21,27,0xcfaa…6602,그 외,mid,mid,6999.995335,3,0
+haircut,8,5,26,30,0x0716…1b90,0xa7f8…c304,mid,mid,6999.991838,1,1
+haircut,8,5,21,31,0xcfaa…6602,0x18a2…6042,mid,mid,5995.995025,1,1
+haircut,8,5,20,32,그 외,0x3ddf…3507,mid,mid,4999.992633,1,0
+haircut,8,5,20,33,그 외,0xf770…576f,mid,mid,4499.998106,1,0
+haircut,8,5,21,34,0xcfaa…6602,0x2a7c…3f8e,mid,mid,4000.993996,1,0
+haircut,8,5,23,27,0x72fc…96df,그 외,mid,mid,3200.497136,2,0
+haircut,8,6,27,35,그 외,그 외,mid,mid,145376.311595,826,0
+haircut,8,6,27,36,그 외,0x34c9…416e,mid,mid,21200.887445,15,0
+haircut,8,6,28,35,0x3927…2cb1,그 외,mid,mid,7800.986668,6,0
+haircut,8,6,27,37,그 외,0xa337…a1b9,mid,mid,6899.993003,7,0
+haircut,8,6,31,38,0x18a2…6042,0x86c6…d1bf,mid,mid,5995.994752,1,1
+haircut,8,6,27,39,그 외,0x245a…bc98,mid,mid,5401.990103,4,0
+haircut,8,6,32,39,0x3ddf…3507,0x245a…bc98,mid,mid,4999.992381,1,1
+haircut,8,6,34,40,0x2a7c…3f8e,0xad3c…a57c,mid,mid,4000.993744,1,1
+haircut,8,6,33,41,0xf770…576f,0x848e…0500,mid,mid,3999.996447,1,1
+haircut,8,6,33,35,0xf770…576f,그 외,mid,mid,500.000714,1,0
+haircut,8,6,27,42,그 외,그 외 큰 주소,mid,hub,118.399177,5,0
+haircut,8,7,35,43,그 외,그 외,mid,mid,125731.105564,1189,0
+haircut,8,7,37,44,0xa337…a1b9,0x07fe…5657,mid,mid,6899.992843,1,1
+haircut,8,7,39,43,0x245a…bc98,그 외,mid,mid,6094.152174,33,0
+haircut,8,7,36,45,0x34c9…416e,0x267d…d6e2,mid,mid,4249.378967,1,1
+haircut,8,7,40,46,0xad3c…a57c,0x7c35…1110,mid,mid,4000.993492,1,1
+haircut,8,7,41,43,0x848e…0500,그 외,mid,mid,3999.995964,1,0
+haircut,8,7,36,43,0x34c9…416e,그 외,mid,mid,2668.44095,77,0
+haircut,8,7,35,45,그 외,0x267d…d6e2,mid,mid,788.489175,1,0
+haircut,8,7,35,47,그 외,0x3e92…a364,mid,mid,222.528856,1,0
+haircut,8,7,36,47,0x34c9…416e,0x3e92…a364,mid,mid,203.41322,1,0
+haircut,8,7,35,48,그 외,그 외 큰 주소,mid,hub,120.949966,3,0
+haircut,8,7,39,49,0x245a…bc98,0xc2f3…7da0,mid,mid,0.607079,1,0
+haircut,8,8,43,50,그 외,그 외,mid,mid,130869.998401,1502,0
+haircut,8,8,49,51,0xc2f3…7da0,0x38ba…a47f,mid,mid,15833.988673,1,1
+haircut,8,8,45,52,0x267d…d6e2,0xcff3…b6ec,mid,mid,8801.655719,1,1
+haircut,8,8,47,53,0x3e92…a364,0x00c3…a9db,mid,mid,7556.752382,1,1
+haircut,8,8,43,54,그 외,그 외 큰 주소,mid,hub,7423.583474,90,0
+haircut,8,8,47,50,0x3e92…a364,그 외,mid,mid,7215.959981,101,0
+haircut,8,8,44,50,0x07fe…5657,그 외,mid,mid,6899.992646,1,0
+haircut,8,8,43,51,그 외,0x38ba…a47f,mid,mid,4948.599115,1,0
+haircut,8,8,49,50,0xc2f3…7da0,그 외,mid,mid,4621.564075,86,0
+haircut,9,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+haircut,9,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120280.089249,1,1
+haircut,9,1,1,3,첫 지갑,0x9a20…920d,mid,mid,111009.961118,1,1
+haircut,9,1,1,4,첫 지갑,0x3408…973b,mid,mid,111009.934865,1,1
+haircut,9,2,4,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.970373,1,1
+haircut,9,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.128135,1,1
+haircut,9,2,3,7,0x9a20…920d,0xf467…fe3f,mid,mid,60099.977541,1,1
+haircut,9,2,2,8,0xc7d6…229a,0xb3a9…a0a5,mid,mid,59175.958353,1,1
+haircut,9,2,3,9,0x9a20…920d,그 외,mid,mid,50809.972712,1,0
+haircut,9,2,4,10,0x3408…973b,0x4d53…cace,mid,mid,49899.961878,1,0
+haircut,9,3,9,11,그 외,그 외,mid,mid,50721.066114,5,0
+haircut,9,3,5,11,0xf52b…c8f5,그 외,mid,mid,50008.967993,5,0
+haircut,9,3,6,11,0xeed2…887f,그 외,mid,mid,46004.13336,5,0
+haircut,9,3,8,11,0xb3a9…a0a5,그 외,mid,mid,36152.972359,4,0
+haircut,9,3,7,11,0xf467…fe3f,그 외,mid,mid,35798.959304,5,0
+haircut,9,3,10,11,0x4d53…cace,그 외,mid,mid,23898.983243,3,0
+haircut,9,3,7,12,0xf467…fe3f,0x1195…9682,mid,mid,16000.988093,1,1
+haircut,9,3,6,13,0xeed2…887f,0x4724…5c46,mid,mid,14999.984401,1,1
+haircut,9,3,10,14,0x4d53…cace,0xebec…0b00,mid,mid,14999.983322,1,1
+haircut,9,3,7,15,0xf467…fe3f,0xc0f1…2ed3,mid,mid,11009.9957,1,1
+haircut,9,3,8,16,0xb3a9…a0a5,0xdf27…6222,mid,mid,11000.99204,1,0
+haircut,9,3,5,17,0xf52b…c8f5,0x1998…3dea,mid,mid,11000.991397,1,0
+haircut,9,3,10,18,0x4d53…cace,0x519a…ff27,mid,mid,11000.991154,1,0
+haircut,9,3,8,13,0xb3a9…a0a5,0x4724…5c46,mid,mid,9999.988057,1,0
+haircut,9,4,11,19,그 외,그 외,mid,mid,196384.928448,78,0
+haircut,9,4,14,19,0xebec…0b00,그 외,mid,mid,29000.964766,13,0
+haircut,9,4,13,19,0x4724…5c46,그 외,mid,mid,17999.978457,4,0
+haircut,9,4,12,19,0x1195…9682,그 외,mid,mid,15406.983743,2,0
+haircut,9,4,15,19,0xc0f1…2ed3,그 외,mid,mid,11001.994604,2,0
+haircut,9,4,16,20,0xdf27…6222,0xcfaa…6602,mid,mid,11000.990885,1,1
+haircut,9,4,17,21,0x1998…3dea,0xc95a…c203,mid,mid,11000.990305,1,1
+haircut,9,4,18,22,0x519a…ff27,0x72fc…96df,mid,mid,11000.989915,1,1
+haircut,9,4,11,21,그 외,0xc95a…c203,mid,mid,8121.693909,1,0
+haircut,9,4,11,23,그 외,0x111f…798a,mid,mid,7707.983822,1,0
+haircut,9,4,13,24,0x4724…5c46,0x0716…1b90,mid,mid,6999.992279,1,0
+haircut,9,4,11,20,그 외,0xcfaa…6602,mid,mid,5995.995298,1,0
+haircut,9,5,19,25,그 외,그 외,mid,mid,232217.166466,200,0
+haircut,9,5,21,25,0xc95a…c203,그 외,mid,mid,19122.678686,18,0
+haircut,9,5,22,26,0x72fc…96df,0x3927…2cb1,mid,mid,7800.988978,1,1
+haircut,9,5,23,27,0x111f…798a,0xf1d6…d405,mid,mid,7707.983423,1,1
+haircut,9,5,20,25,0xcfaa…6602,그 외,mid,mid,6999.995335,3,0
+haircut,9,5,24,28,0x0716…1b90,0xa7f8…c304,mid,mid,6999.991838,1,1
+haircut,9,5,20,29,0xcfaa…6602,0x18a2…6042,mid,mid,5995.995025,1,0
+haircut,9,5,19,30,그 외,0x3ddf…3507,mid,mid,4999.992633,1,0
+haircut,9,5,20,31,0xcfaa…6602,0x2a7c…3f8e,mid,mid,4000.993996,1,0
+haircut,9,5,22,25,0x72fc…96df,그 외,mid,mid,3200.497136,2,0
+haircut,9,6,25,32,그 외,그 외,mid,mid,149876.308755,828,0
+haircut,9,6,25,33,그 외,0x34c9…416e,mid,mid,21200.887445,15,0
+haircut,9,6,26,32,0x3927…2cb1,그 외,mid,mid,7800.986668,6,0
+haircut,9,6,25,34,그 외,0xa337…a1b9,mid,mid,6899.993003,7,0
+haircut,9,6,29,35,0x18a2…6042,0x86c6…d1bf,mid,mid,5995.994752,1,1
+haircut,9,6,25,36,그 외,0x245a…bc98,mid,mid,5401.990103,4,0
+haircut,9,6,30,36,0x3ddf…3507,0x245a…bc98,mid,mid,4999.992381,1,1
+haircut,9,6,31,37,0x2a7c…3f8e,0xad3c…a57c,mid,mid,4000.993744,1,1
+haircut,9,6,25,38,그 외,그 외 큰 주소,mid,hub,118.399177,5,0
+haircut,9,7,32,39,그 외,그 외,mid,mid,129731.101528,1190,0
+haircut,9,7,34,40,0xa337…a1b9,0x07fe…5657,mid,mid,6899.992843,1,1
+haircut,9,7,36,39,0x245a…bc98,그 외,mid,mid,6094.152174,33,0
+haircut,9,7,33,41,0x34c9…416e,0x267d…d6e2,mid,mid,4249.378967,1,1
+haircut,9,7,37,42,0xad3c…a57c,0x7c35…1110,mid,mid,4000.993492,1,1
+haircut,9,7,33,39,0x34c9…416e,그 외,mid,mid,2668.44095,77,0
+haircut,9,7,32,41,그 외,0x267d…d6e2,mid,mid,788.489175,1,0
+haircut,9,7,32,43,그 외,0x3e92…a364,mid,mid,222.528856,1,0
+haircut,9,7,33,43,0x34c9…416e,0x3e92…a364,mid,mid,203.41322,1,0
+haircut,9,7,32,44,그 외,그 외 큰 주소,mid,hub,120.949966,3,0
+haircut,9,7,36,45,0x245a…bc98,0xc2f3…7da0,mid,mid,0.607079,1,0
+haircut,9,8,39,46,그 외,그 외,mid,mid,124450.210521,1500,0
+haircut,9,8,45,47,0xc2f3…7da0,0x38ba…a47f,mid,mid,15833.988673,1,1
+haircut,9,8,41,48,0x267d…d6e2,0xcff3…b6ec,mid,mid,8801.655719,1,1
+haircut,9,8,43,49,0x3e92…a364,0x00c3…a9db,mid,mid,7556.752382,1,1
+haircut,9,8,39,50,그 외,그 외 큰 주소,mid,hub,7423.583474,90,0
+haircut,9,8,43,46,0x3e92…a364,그 외,mid,mid,7215.959981,101,0
+haircut,9,8,40,51,0x07fe…5657,0x4e71…e671,mid,mid,6899.992646,1,0
+haircut,9,8,39,52,그 외,0x6c35…4758,mid,mid,6419.787879,2,0
+haircut,9,8,39,47,그 외,0x38ba…a47f,mid,mid,4948.599115,1,0
+haircut,9,8,45,46,0xc2f3…7da0,그 외,mid,mid,4620.957038,85,0
+haircut,9,8,45,52,0xc2f3…7da0,0x6c35…4758,mid,mid,0.607037,1,0
+haircut,9,9,46,53,그 외,그 외,mid,mid,98017.937956,1144,0
+haircut,9,9,47,54,0x38ba…a47f,0x126b…465f,mid,mid,39540.099826,1,1
+haircut,9,9,48,53,0xcff3…b6ec,그 외,mid,mid,25741.351826,90,0
+haircut,9,9,46,55,그 외,그 외 큰 주소,mid,hub,9563.030195,73,0
+haircut,9,9,52,56,0x6c35…4758,0x4456…6efa,mid,mid,6420.393971,1,1
+haircut,9,9,51,57,0x4e71…e671,0xa2ab…dba8,mid,mid,5910.839903,1,1
+haircut,9,9,46,54,그 외,0x126b…465f,mid,mid,1348.377313,1,0
+haircut,9,9,51,53,0x4e71…e671,그 외,mid,mid,989.047403,2,0
+haircut,10,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+haircut,10,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120280.089249,1,1
+haircut,10,1,1,3,첫 지갑,0x9a20…920d,mid,mid,111009.961118,1,1
+haircut,10,1,1,4,첫 지갑,0x3408…973b,mid,mid,111009.934865,1,1
+haircut,10,2,4,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.970373,1,1
+haircut,10,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.128135,1,1
+haircut,10,2,3,7,0x9a20…920d,0xf467…fe3f,mid,mid,60099.977541,1,1
+haircut,10,2,2,8,0xc7d6…229a,그 외,mid,mid,59175.958353,1,0
+haircut,10,2,3,8,0x9a20…920d,그 외,mid,mid,50809.972712,1,0
+haircut,10,2,4,9,0x3408…973b,0x4d53…cace,mid,mid,49899.961878,1,0
+haircut,10,3,8,10,그 외,그 외,mid,mid,86874.038472,9,0
+haircut,10,3,5,10,0xf52b…c8f5,그 외,mid,mid,50008.967993,5,0
+haircut,10,3,7,10,0xf467…fe3f,그 외,mid,mid,46808.955003,6,0
+haircut,10,3,6,10,0xeed2…887f,그 외,mid,mid,46004.13336,5,0
+haircut,10,3,9,10,0x4d53…cace,그 외,mid,mid,23898.983243,3,0
+haircut,10,3,7,11,0xf467…fe3f,0x1195…9682,mid,mid,16000.988093,1,1
+haircut,10,3,6,12,0xeed2…887f,0x4724…5c46,mid,mid,14999.984401,1,1
+haircut,10,3,9,13,0x4d53…cace,0xebec…0b00,mid,mid,14999.983322,1,1
+haircut,10,3,8,14,그 외,0xdf27…6222,mid,mid,11000.99204,1,0
+haircut,10,3,5,15,0xf52b…c8f5,0x1998…3dea,mid,mid,11000.991397,1,0
+haircut,10,3,9,16,0x4d53…cace,0x519a…ff27,mid,mid,11000.991154,1,0
+haircut,10,3,8,12,그 외,0x4724…5c46,mid,mid,9999.988057,1,0
+haircut,10,4,10,17,그 외,그 외,mid,mid,207386.923052,80,0
+haircut,10,4,13,17,0xebec…0b00,그 외,mid,mid,29000.964766,13,0
+haircut,10,4,12,17,0x4724…5c46,그 외,mid,mid,17999.978457,4,0
+haircut,10,4,11,17,0x1195…9682,그 외,mid,mid,15406.983743,2,0
+haircut,10,4,14,18,0xdf27…6222,0xcfaa…6602,mid,mid,11000.990885,1,1
+haircut,10,4,15,19,0x1998…3dea,0xc95a…c203,mid,mid,11000.990305,1,1
+haircut,10,4,16,20,0x519a…ff27,0x72fc…96df,mid,mid,11000.989915,1,1
+haircut,10,4,10,19,그 외,0xc95a…c203,mid,mid,8121.693909,1,0
+haircut,10,4,10,21,그 외,0x111f…798a,mid,mid,7707.983822,1,0
+haircut,10,4,12,22,0x4724…5c46,0x0716…1b90,mid,mid,6999.992279,1,0
+haircut,10,4,10,18,그 외,0xcfaa…6602,mid,mid,5995.995298,1,0
+haircut,10,5,17,23,그 외,그 외,mid,mid,232217.166466,200,0
+haircut,10,5,19,23,0xc95a…c203,그 외,mid,mid,19122.678686,18,0
+haircut,10,5,20,24,0x72fc…96df,0x3927…2cb1,mid,mid,7800.988978,1,1
+haircut,10,5,21,25,0x111f…798a,0xf1d6…d405,mid,mid,7707.983423,1,1
+haircut,10,5,18,23,0xcfaa…6602,그 외,mid,mid,6999.995335,3,0
+haircut,10,5,22,26,0x0716…1b90,0xa7f8…c304,mid,mid,6999.991838,1,1
+haircut,10,5,18,27,0xcfaa…6602,0x18a2…6042,mid,mid,5995.995025,1,0
+haircut,10,5,17,28,그 외,0x3ddf…3507,mid,mid,4999.992633,1,0
+haircut,10,5,18,29,0xcfaa…6602,0x2a7c…3f8e,mid,mid,4000.993996,1,0
+haircut,10,5,20,23,0x72fc…96df,그 외,mid,mid,3200.497136,2,0
+haircut,10,6,23,30,그 외,그 외,mid,mid,149876.308755,828,0
+haircut,10,6,23,31,그 외,0x34c9…416e,mid,mid,21200.887445,15,0
+haircut,10,6,24,30,0x3927…2cb1,그 외,mid,mid,7800.986668,6,0
+haircut,10,6,23,32,그 외,0xa337…a1b9,mid,mid,6899.993003,7,0
+haircut,10,6,27,33,0x18a2…6042,0x86c6…d1bf,mid,mid,5995.994752,1,1
+haircut,10,6,23,34,그 외,0x245a…bc98,mid,mid,5401.990103,4,0
+haircut,10,6,28,34,0x3ddf…3507,0x245a…bc98,mid,mid,4999.992381,1,1
+haircut,10,6,29,35,0x2a7c…3f8e,0xad3c…a57c,mid,mid,4000.993744,1,1
+haircut,10,6,23,36,그 외,그 외 큰 주소,mid,hub,118.399177,5,0
+haircut,10,7,30,37,그 외,그 외,mid,mid,129731.101528,1190,0
+haircut,10,7,32,38,0xa337…a1b9,0x07fe…5657,mid,mid,6899.992843,1,1
+haircut,10,7,34,37,0x245a…bc98,그 외,mid,mid,6094.152174,33,0
+haircut,10,7,31,39,0x34c9…416e,0x267d…d6e2,mid,mid,4249.378967,1,1
+haircut,10,7,35,40,0xad3c…a57c,0x7c35…1110,mid,mid,4000.993492,1,1
+haircut,10,7,31,37,0x34c9…416e,그 외,mid,mid,2668.44095,77,0
+haircut,10,7,30,39,그 외,0x267d…d6e2,mid,mid,788.489175,1,0
+haircut,10,7,30,41,그 외,0x3e92…a364,mid,mid,222.528856,1,0
+haircut,10,7,31,41,0x34c9…416e,0x3e92…a364,mid,mid,203.41322,1,0
+haircut,10,7,30,42,그 외,그 외 큰 주소,mid,hub,120.949966,3,0
+haircut,10,7,34,43,0x245a…bc98,0xc2f3…7da0,mid,mid,0.607079,1,0
+haircut,10,8,37,44,그 외,그 외,mid,mid,124450.210521,1500,0
+haircut,10,8,43,45,0xc2f3…7da0,0x38ba…a47f,mid,mid,15833.988673,1,1
+haircut,10,8,39,46,0x267d…d6e2,0xcff3…b6ec,mid,mid,8801.655719,1,1
+haircut,10,8,41,47,0x3e92…a364,0x00c3…a9db,mid,mid,7556.752382,1,1
+haircut,10,8,37,48,그 외,그 외 큰 주소,mid,hub,7423.583474,90,0
+haircut,10,8,41,44,0x3e92…a364,그 외,mid,mid,7215.959981,101,0
+haircut,10,8,38,49,0x07fe…5657,0x4e71…e671,mid,mid,6899.992646,1,0
+haircut,10,8,37,50,그 외,0x6c35…4758,mid,mid,6419.787879,2,0
+haircut,10,8,37,45,그 외,0x38ba…a47f,mid,mid,4948.599115,1,0
+haircut,10,8,43,44,0xc2f3…7da0,그 외,mid,mid,4620.957038,85,0
+haircut,10,8,43,50,0xc2f3…7da0,0x6c35…4758,mid,mid,0.607037,1,0
+haircut,10,9,44,51,그 외,그 외,mid,mid,93760.797921,1142,0
+haircut,10,9,45,52,0x38ba…a47f,0x126b…465f,mid,mid,39540.099826,1,1
+haircut,10,9,46,51,0xcff3…b6ec,그 외,mid,mid,25741.351826,90,0
+haircut,10,9,44,53,그 외,그 외 큰 주소,mid,hub,9563.030195,73,0
+haircut,10,9,50,54,0x6c35…4758,0x4456…6efa,mid,mid,6420.393971,1,1
+haircut,10,9,49,55,0x4e71…e671,0xa2ab…dba8,mid,mid,5910.839903,1,1
+haircut,10,9,44,56,그 외,0x6728…4611,mid,mid,2253.281955,1,0
+haircut,10,9,44,57,그 외,0xbb41…c3e7,mid,mid,2003.858079,1,0
+haircut,10,9,44,52,그 외,0x126b…465f,mid,mid,1348.377313,1,0
+haircut,10,9,49,51,0x4e71…e671,그 외,mid,mid,989.047403,2,0
+haircut,10,10,51,58,그 외,그 외,mid,hop,96289.230421,1054,0
+haircut,10,10,52,58,0x126b…465f,그 외,mid,hop,43502.748515,111,0
+haircut,10,10,57,59,0xbb41…c3e7,0xd4e3…23ba,mid,hop,16671.665654,1,1
+haircut,10,10,56,60,0x6728…4611,0xd328…00ef,mid,hop,13878.893603,1,1
+haircut,10,10,54,58,0x4456…6efa,그 외,mid,hop,10965.478794,98,0
+haircut,10,10,51,61,그 외,그 외 큰 주소,mid,hub,9526.284644,276,0
+haircut,10,10,55,58,0xa2ab…dba8,그 외,mid,hop,5910.839484,2,0
+fifo,1,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+fifo,1,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120279.985668,1,1
+fifo,1,1,1,3,첫 지갑,0x3408…973b,mid,mid,111010.0,1,1
+fifo,1,1,1,4,첫 지갑,0x9a20…920d,mid,mid,111010.0,1,1
+fifo,2,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+fifo,2,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120279.985668,1,1
+fifo,2,1,1,3,첫 지갑,0x3408…973b,mid,mid,111010.0,1,1
+fifo,2,1,1,4,첫 지갑,0x9a20…920d,mid,mid,111010.0,1,1
+fifo,2,2,3,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.997165,1,1
+fifo,2,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.15706,1,1
+fifo,2,2,4,7,0x9a20…920d,0xf467…fe3f,mid,mid,60100.0,1,1
+fifo,2,2,2,8,0xc7d6…229a,0xb3a9…a0a5,mid,mid,59175.825668,1,1
+fifo,2,2,4,9,0x9a20…920d,0x9409…48c5,mid,mid,50809.989099,1,1
+fifo,2,2,3,10,0x3408…973b,0x4d53…cace,mid,mid,49900.0,1,1
+fifo,3,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+fifo,3,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120279.985668,1,1
+fifo,3,1,1,3,첫 지갑,0x3408…973b,mid,mid,111010.0,1,1
+fifo,3,1,1,4,첫 지갑,0x9a20…920d,mid,mid,111010.0,1,1
+fifo,3,2,3,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.997165,1,1
+fifo,3,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.15706,1,1
+fifo,3,2,4,7,0x9a20…920d,0xf467…fe3f,mid,mid,60100.0,1,1
+fifo,3,2,2,8,0xc7d6…229a,0xb3a9…a0a5,mid,mid,59175.825668,1,1
+fifo,3,2,4,9,0x9a20…920d,0x9409…48c5,mid,mid,50809.989099,1,1
+fifo,3,2,3,10,0x3408…973b,0x4d53…cace,mid,mid,49900.0,1,1
+fifo,3,3,9,11,0x9409…48c5,그 외,mid,mid,28719.082463,3,0
+fifo,3,3,5,11,0xf52b…c8f5,그 외,mid,mid,28006.986182,3,0
+fifo,3,3,7,11,0xf467…fe3f,그 외,mid,mid,24797.966593,4,0
+fifo,3,3,7,12,0xf467…fe3f,0x1195…9682,mid,mid,16001.0,1,1
+fifo,3,3,10,13,0x4d53…cace,0xebec…0b00,mid,mid,15000.0,1,1
+fifo,3,3,6,14,0xeed2…887f,0x4724…5c46,mid,mid,15000.0,1,1
+fifo,3,3,6,11,0xeed2…887f,그 외,mid,mid,13001.146686,2,0
+fifo,3,3,7,15,0xf467…fe3f,0xc0f1…2ed3,mid,mid,11010.0,1,1
+fifo,3,3,10,16,0x4d53…cace,0x519a…ff27,mid,mid,11001.0,1,1
+fifo,3,3,10,17,0x4d53…cace,0xe0ed…480f,mid,mid,11001.0,1,1
+fifo,3,3,10,18,0x4d53…cace,0xf627…cc26,mid,mid,11001.0,1,1
+fifo,3,3,9,19,0x9409…48c5,0x86ba…d3fe,mid,mid,11001.0,1,1
+fifo,3,3,9,20,0x9409…48c5,0x8b1b…728f,mid,mid,11001.0,1,1
+fifo,3,3,8,21,0xb3a9…a0a5,0x4e71…14e8,mid,mid,11001.0,1,1
+fifo,3,3,8,22,0xb3a9…a0a5,0x8bc8…b855,mid,mid,11001.0,1,1
+fifo,3,3,8,23,0xb3a9…a0a5,0xdf27…6222,mid,mid,11001.0,1,1
+fifo,3,3,6,24,0xeed2…887f,0x82ef…551d,mid,mid,11001.0,1,1
+fifo,3,3,6,25,0xeed2…887f,0x90c3…5628,mid,mid,11001.0,1,1
+fifo,3,3,6,26,0xeed2…887f,0x99c1…1854,mid,mid,11001.0,1,1
+fifo,3,3,7,27,0xf467…fe3f,0xbdd0…63a1,mid,mid,11001.0,1,1
+fifo,3,3,5,28,0xf52b…c8f5,0x1998…3dea,mid,mid,11001.0,1,1
+fifo,3,3,5,29,0xf52b…c8f5,0xb30c…3830,mid,mid,11001.0,1,1
+fifo,3,3,5,30,0xf52b…c8f5,0xf3fc…a421,mid,mid,11001.0,1,1
+fifo,3,3,8,31,0xb3a9…a0a5,0x73d7…40bc,mid,mid,11000.999999,1,1
+fifo,3,3,8,14,0xb3a9…a0a5,0x4724…5c46,mid,mid,10000.0,1,0
+fifo,3,3,8,11,0xb3a9…a0a5,그 외,mid,mid,3149.825668,1,0
+fifo,3,3,10,11,0x4d53…cace,그 외,mid,mid,1896.995842,1,0
+fifo,4,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+fifo,4,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120279.985668,1,1
+fifo,4,1,1,3,첫 지갑,0x3408…973b,mid,mid,111010.0,1,1
+fifo,4,1,1,4,첫 지갑,0x9a20…920d,mid,mid,111010.0,1,1
+fifo,4,2,3,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.997165,1,1
+fifo,4,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.15706,1,1
+fifo,4,2,4,7,0x9a20…920d,0xf467…fe3f,mid,mid,60100.0,1,1
+fifo,4,2,2,8,0xc7d6…229a,0xb3a9…a0a5,mid,mid,59175.825668,1,1
+fifo,4,2,4,9,0x9a20…920d,0x9409…48c5,mid,mid,50809.989099,1,1
+fifo,4,2,3,10,0x3408…973b,0x4d53…cace,mid,mid,49900.0,1,1
+fifo,4,3,5,11,0xf52b…c8f5,그 외,mid,mid,39007.986182,4,0
+fifo,4,3,6,11,0xeed2…887f,그 외,mid,mid,35003.146686,4,0
+fifo,4,3,7,11,0xf467…fe3f,그 외,mid,mid,33002.999406,4,0
+fifo,4,3,7,12,0xf467…fe3f,0x1195…9682,mid,mid,16001.0,1,1
+fifo,4,3,10,13,0x4d53…cace,0xebec…0b00,mid,mid,15000.0,1,1
+fifo,4,3,6,14,0xeed2…887f,0x4724…5c46,mid,mid,15000.0,1,1
+fifo,4,3,8,11,0xb3a9…a0a5,그 외,mid,mid,14150.825667,2,0
+fifo,4,3,7,15,0xf467…fe3f,0xc0f1…2ed3,mid,mid,11010.0,1,1
+fifo,4,3,10,16,0x4d53…cace,0x519a…ff27,mid,mid,11001.0,1,1
+fifo,4,3,10,17,0x4d53…cace,0xe0ed…480f,mid,mid,11001.0,1,1
+fifo,4,3,10,18,0x4d53…cace,0xf627…cc26,mid,mid,11001.0,1,1
+fifo,4,3,9,19,0x9409…48c5,0x86ba…d3fe,mid,mid,11001.0,1,1
+fifo,4,3,9,20,0x9409…48c5,0x8b1b…728f,mid,mid,11001.0,1,1
+fifo,4,3,8,21,0xb3a9…a0a5,0x4e71…14e8,mid,mid,11001.0,1,1
+fifo,4,3,8,22,0xb3a9…a0a5,0x8bc8…b855,mid,mid,11001.0,1,0
+fifo,4,3,8,23,0xb3a9…a0a5,0xdf27…6222,mid,mid,11001.0,1,0
+fifo,4,3,6,24,0xeed2…887f,0x99c1…1854,mid,mid,11001.0,1,0
+fifo,4,3,5,25,0xf52b…c8f5,0x1998…3dea,mid,mid,11001.0,1,0
+fifo,4,3,5,26,0xf52b…c8f5,0xf3fc…a421,mid,mid,11001.0,1,0
+fifo,4,3,9,11,0x9409…48c5,그 외,mid,mid,11000.997883,1,0
+fifo,4,3,9,27,0x9409…48c5,0x32eb…0307,mid,mid,10010.1,1,0
+fifo,4,3,8,14,0xb3a9…a0a5,0x4724…5c46,mid,mid,10000.0,1,0
+fifo,4,3,9,28,0x9409…48c5,0x757c…51b1,mid,mid,7707.98458,1,0
+fifo,4,3,7,28,0xf467…fe3f,0x757c…51b1,mid,mid,2795.967186,1,0
+fifo,4,3,10,11,0x4d53…cace,그 외,mid,mid,1896.995842,1,0
+fifo,4,4,11,29,그 외,그 외,mid,mid,116479.888323,60,0
+fifo,4,4,13,29,0xebec…0b00,그 외,mid,mid,29000.99412,13,0
+fifo,4,4,14,29,0x4724…5c46,그 외,mid,mid,17999.998719,4,0
+fifo,4,4,20,29,0x8b1b…728f,그 외,mid,mid,11005.997018,2,0
+fifo,4,4,15,29,0xc0f1…2ed3,그 외,mid,mid,11001.9989,2,0
+fifo,4,4,25,30,0x1998…3dea,0xc95a…c203,mid,mid,11000.998908,1,1
+fifo,4,4,23,31,0xdf27…6222,0xcfaa…6602,mid,mid,11000.998845,1,1
+fifo,4,4,16,32,0x519a…ff27,0x72fc…96df,mid,mid,11000.998761,1,1
+fifo,4,4,19,29,0x86ba…d3fe,그 외,mid,mid,11000.998698,3,0
+fifo,4,4,24,33,0x99c1…1854,0x7a98…2669,mid,mid,10950.0,1,1
+fifo,4,4,12,34,0x1195…9682,0x934e…15db,mid,mid,10401.9948,1,1
+fifo,4,4,22,33,0x8bc8…b855,0x7a98…2669,mid,mid,10250.0,1,1
+fifo,4,4,11,35,그 외,0x7cf9…cbdd,mid,mid,10000.998124,2,0
+fifo,4,4,26,35,0xf3fc…a421,0x7cf9…cbdd,mid,mid,10000.0,1,1
+fifo,4,4,28,36,0x757c…51b1,0x111f…798a,mid,mid,7707.984181,1,1
+fifo,4,4,27,37,0x32eb…0307,0xf920…5d35,mid,mid,7000.0,1,1
+fifo,4,4,14,38,0x4724…5c46,0x0716…1b90,mid,mid,6999.999559,1,1
+fifo,4,4,11,31,그 외,0xcfaa…6602,mid,mid,5995.999181,1,0
+fifo,4,4,12,29,0x1195…9682,그 외,mid,mid,5005.0,1,0
+fifo,4,4,26,30,0xf3fc…a421,0xc95a…c203,mid,mid,4860.275123,1,0
+fifo,4,4,17,29,0xe0ed…480f,그 외,mid,mid,3900.99622,5,0
+fifo,4,4,27,29,0x32eb…0307,그 외,mid,mid,3000.0,1,0
+fifo,4,4,28,29,0x757c…51b1,그 외,mid,mid,2795.966766,1,0
+fifo,5,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+fifo,5,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120279.985668,1,1
+fifo,5,1,1,3,첫 지갑,0x3408…973b,mid,mid,111010.0,1,1
+fifo,5,1,1,4,첫 지갑,0x9a20…920d,mid,mid,111010.0,1,1
+fifo,5,2,3,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.997165,1,1
+fifo,5,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.15706,1,1
+fifo,5,2,4,7,0x9a20…920d,0xf467…fe3f,mid,mid,60100.0,1,1
+fifo,5,2,2,8,0xc7d6…229a,0xb3a9…a0a5,mid,mid,59175.825668,1,1
+fifo,5,2,4,9,0x9a20…920d,0x9409…48c5,mid,mid,50809.989099,1,1
+fifo,5,2,3,10,0x3408…973b,0x4d53…cace,mid,mid,49900.0,1,1
+fifo,5,3,9,11,0x9409…48c5,그 외,mid,mid,50721.082463,5,0
+fifo,5,3,5,11,0xf52b…c8f5,그 외,mid,mid,39007.986182,4,0
+fifo,5,3,7,11,0xf467…fe3f,그 외,mid,mid,35798.966593,5,0
+fifo,5,3,6,11,0xeed2…887f,그 외,mid,mid,35003.146686,4,0
+fifo,5,3,8,11,0xb3a9…a0a5,그 외,mid,mid,25151.825667,3,0
+fifo,5,3,7,12,0xf467…fe3f,0x1195…9682,mid,mid,16001.0,1,1
+fifo,5,3,10,13,0x4d53…cace,0xebec…0b00,mid,mid,15000.0,1,1
+fifo,5,3,6,14,0xeed2…887f,0x4724…5c46,mid,mid,15000.0,1,1
+fifo,5,3,7,15,0xf467…fe3f,0xc0f1…2ed3,mid,mid,11010.0,1,1
+fifo,5,3,10,16,0x4d53…cace,0x519a…ff27,mid,mid,11001.0,1,1
+fifo,5,3,10,17,0x4d53…cace,0xe0ed…480f,mid,mid,11001.0,1,1
+fifo,5,3,10,18,0x4d53…cace,0xf627…cc26,mid,mid,11001.0,1,1
+fifo,5,3,8,19,0xb3a9…a0a5,0x8bc8…b855,mid,mid,11001.0,1,0
+fifo,5,3,8,20,0xb3a9…a0a5,0xdf27…6222,mid,mid,11001.0,1,0
+fifo,5,3,6,21,0xeed2…887f,0x99c1…1854,mid,mid,11001.0,1,0
+fifo,5,3,5,22,0xf52b…c8f5,0x1998…3dea,mid,mid,11001.0,1,0
+fifo,5,3,5,23,0xf52b…c8f5,0xf3fc…a421,mid,mid,11001.0,1,0
+fifo,5,3,8,14,0xb3a9…a0a5,0x4724…5c46,mid,mid,10000.0,1,0
+fifo,5,3,10,11,0x4d53…cace,그 외,mid,mid,1896.995842,1,0
+fifo,5,4,11,24,그 외,그 외,mid,mid,146277.850806,67,0
+fifo,5,4,13,24,0xebec…0b00,그 외,mid,mid,23999.99454,12,0
+fifo,5,4,14,24,0x4724…5c46,그 외,mid,mid,17999.998719,4,0
+fifo,5,4,15,24,0xc0f1…2ed3,그 외,mid,mid,11001.9989,2,0
+fifo,5,4,22,25,0x1998…3dea,0xc95a…c203,mid,mid,11000.998908,1,1
+fifo,5,4,20,26,0xdf27…6222,0xcfaa…6602,mid,mid,11000.998845,1,1
+fifo,5,4,16,27,0x519a…ff27,0x72fc…96df,mid,mid,11000.998761,1,1
+fifo,5,4,21,28,0x99c1…1854,0x7a98…2669,mid,mid,10950.0,1,1
+fifo,5,4,12,29,0x1195…9682,0x934e…15db,mid,mid,10401.9948,1,1
+fifo,5,4,19,28,0x8bc8…b855,0x7a98…2669,mid,mid,10250.0,1,1
+fifo,5,4,11,30,그 외,0x7cf9…cbdd,mid,mid,10000.998124,2,0
+fifo,5,4,23,30,0xf3fc…a421,0x7cf9…cbdd,mid,mid,10000.0,1,1
+fifo,5,4,11,31,그 외,0x111f…798a,mid,mid,7707.984181,1,0
+fifo,5,4,14,32,0x4724…5c46,0x0716…1b90,mid,mid,6999.999559,1,0
+fifo,5,4,11,26,그 외,0xcfaa…6602,mid,mid,5995.999181,1,0
+fifo,5,4,12,24,0x1195…9682,그 외,mid,mid,5005.0,1,0
+fifo,5,4,11,33,그 외,0x2bae…0f80,mid,mid,5004.999999,1,0
+fifo,5,4,13,34,0xebec…0b00,0x83ea…0d4f,mid,mid,5000.99958,1,0
+fifo,5,4,23,25,0xf3fc…a421,0xc95a…c203,mid,mid,4860.275123,1,0
+fifo,5,4,17,24,0xe0ed…480f,그 외,mid,mid,3900.99622,5,0
+fifo,5,5,24,35,그 외,그 외,mid,mid,191569.500143,171,0
+fifo,5,5,28,35,0x7a98…2669,그 외,mid,mid,21199.982381,14,0
+fifo,5,5,25,35,0xc95a…c203,그 외,mid,mid,15861.270188,11,0
+fifo,5,5,26,35,0xcfaa…6602,그 외,mid,mid,11000.997291,4,0
+fifo,5,5,29,35,0x934e…15db,그 외,mid,mid,10401.993099,5,0
+fifo,5,5,27,36,0x72fc…96df,0x3927…2cb1,mid,mid,7800.99496,1,1
+fifo,5,5,31,37,0x111f…798a,0xf1d6…d405,mid,mid,7707.983782,1,1
+fifo,5,5,30,35,0x7cf9…cbdd,그 외,mid,mid,7301.428124,10,0
+fifo,5,5,32,38,0x0716…1b90,0xa7f8…c304,mid,mid,6999.999118,1,1
+fifo,5,5,26,39,0xcfaa…6602,0x18a2…6042,mid,mid,5995.998908,1,1
+fifo,5,5,33,40,0x2bae…0f80,0x1df4…7ece,mid,mid,5004.999327,1,1
+fifo,5,5,34,41,0x83ea…0d4f,0xcf33…bfbe,mid,mid,5000.99916,1,1
+fifo,5,5,27,35,0x72fc…96df,그 외,mid,mid,3200.5,2,0
+fifo,6,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+fifo,6,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120279.985668,1,1
+fifo,6,1,1,3,첫 지갑,0x3408…973b,mid,mid,111010.0,1,1
+fifo,6,1,1,4,첫 지갑,0x9a20…920d,mid,mid,111010.0,1,1
+fifo,6,2,3,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.997165,1,1
+fifo,6,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.15706,1,1
+fifo,6,2,4,7,0x9a20…920d,0xf467…fe3f,mid,mid,60100.0,1,1
+fifo,6,2,2,8,0xc7d6…229a,0xb3a9…a0a5,mid,mid,59175.825668,1,1
+fifo,6,2,4,9,0x9a20…920d,0x9409…48c5,mid,mid,50809.989099,1,1
+fifo,6,2,3,10,0x3408…973b,0x4d53…cace,mid,mid,49900.0,1,1
+fifo,6,3,9,11,0x9409…48c5,그 외,mid,mid,50721.082463,5,0
+fifo,6,3,5,11,0xf52b…c8f5,그 외,mid,mid,50008.986182,5,0
+fifo,6,3,8,11,0xb3a9…a0a5,그 외,mid,mid,36152.825667,4,0
+fifo,6,3,7,11,0xf467…fe3f,그 외,mid,mid,35798.966593,5,0
+fifo,6,3,6,11,0xeed2…887f,그 외,mid,mid,35003.146686,4,0
+fifo,6,3,10,11,0x4d53…cace,그 외,mid,mid,23898.995842,3,0
+fifo,6,3,7,12,0xf467…fe3f,0x1195…9682,mid,mid,16001.0,1,1
+fifo,6,3,10,13,0x4d53…cace,0xebec…0b00,mid,mid,15000.0,1,1
+fifo,6,3,6,14,0xeed2…887f,0x4724…5c46,mid,mid,15000.0,1,1
+fifo,6,3,7,15,0xf467…fe3f,0xc0f1…2ed3,mid,mid,11010.0,1,1
+fifo,6,3,10,16,0x4d53…cace,0x519a…ff27,mid,mid,11001.0,1,1
+fifo,6,3,8,17,0xb3a9…a0a5,0xdf27…6222,mid,mid,11001.0,1,0
+fifo,6,3,6,18,0xeed2…887f,0x99c1…1854,mid,mid,11001.0,1,0
+fifo,6,3,5,19,0xf52b…c8f5,0x1998…3dea,mid,mid,11001.0,1,0
+fifo,6,3,8,14,0xb3a9…a0a5,0x4724…5c46,mid,mid,10000.0,1,0
+fifo,6,4,11,20,그 외,그 외,mid,mid,170179.84515,75,0
+fifo,6,4,13,20,0xebec…0b00,그 외,mid,mid,29000.99412,13,0
+fifo,6,4,14,20,0x4724…5c46,그 외,mid,mid,17999.998719,4,0
+fifo,6,4,15,20,0xc0f1…2ed3,그 외,mid,mid,11001.9989,2,0
+fifo,6,4,19,21,0x1998…3dea,0xc95a…c203,mid,mid,11000.998908,1,1
+fifo,6,4,17,22,0xdf27…6222,0xcfaa…6602,mid,mid,11000.998845,1,1
+fifo,6,4,16,23,0x519a…ff27,0x72fc…96df,mid,mid,11000.998761,1,1
+fifo,6,4,18,24,0x99c1…1854,0x7a98…2669,mid,mid,10950.0,1,1
+fifo,6,4,12,25,0x1195…9682,0x934e…15db,mid,mid,10401.9948,1,1
+fifo,6,4,11,24,그 외,0x7a98…2669,mid,mid,10250.0,1,0
+fifo,6,4,11,26,그 외,0x111f…798a,mid,mid,7707.984181,1,0
+fifo,6,4,14,27,0x4724…5c46,0x0716…1b90,mid,mid,6999.999559,1,0
+fifo,6,4,11,22,그 외,0xcfaa…6602,mid,mid,5995.999181,1,0
+fifo,6,4,12,20,0x1195…9682,그 외,mid,mid,5005.0,1,0
+fifo,6,4,11,28,그 외,0x2bae…0f80,mid,mid,5004.999999,1,0
+fifo,6,4,11,21,그 외,0xc95a…c203,mid,mid,4860.275123,1,0
+fifo,6,5,20,29,그 외,그 외,mid,mid,199871.926797,181,0
+fifo,6,5,24,29,0x7a98…2669,그 외,mid,mid,21199.982381,14,0
+fifo,6,5,21,29,0xc95a…c203,그 외,mid,mid,11861.270524,10,0
+fifo,6,5,23,30,0x72fc…96df,0x3927…2cb1,mid,mid,7800.99496,1,1
+fifo,6,5,26,31,0x111f…798a,0xf1d6…d405,mid,mid,7707.983782,1,1
+fifo,6,5,27,32,0x0716…1b90,0xa7f8…c304,mid,mid,6999.999118,1,1
+fifo,6,5,22,29,0xcfaa…6602,그 외,mid,mid,6999.998509,3,0
+fifo,6,5,22,33,0xcfaa…6602,0x18a2…6042,mid,mid,5995.998908,1,1
+fifo,6,5,25,29,0x934e…15db,그 외,mid,mid,5401.998551,4,0
+fifo,6,5,28,34,0x2bae…0f80,0x1df4…7ece,mid,mid,5004.999327,1,1
+fifo,6,5,25,35,0x934e…15db,0x3ddf…3507,mid,mid,4999.994548,1,0
+fifo,6,5,22,36,0xcfaa…6602,0x2a7c…3f8e,mid,mid,4000.998782,1,0
+fifo,6,5,20,37,그 외,0x3160…3943,mid,mid,4000.00063,1,0
+fifo,6,5,21,38,0xc95a…c203,0x5a07…c8bf,mid,mid,3999.999664,1,0
+fifo,6,5,23,29,0x72fc…96df,그 외,mid,mid,3200.5,2,0
+fifo,6,6,29,39,그 외,그 외,mid,mid,164991.166803,835,0
+fifo,6,6,30,39,0x3927…2cb1,그 외,mid,mid,7800.99265,6,0
+fifo,6,6,33,40,0x18a2…6042,0x86c6…d1bf,mid,mid,5995.998635,1,1
+fifo,6,6,29,41,그 외,0x245a…bc98,mid,mid,5401.997102,4,0
+fifo,6,6,34,39,0x1df4…7ece,그 외,mid,mid,5004.996933,6,0
+fifo,6,6,35,41,0x3ddf…3507,0x245a…bc98,mid,mid,4999.994296,1,1
+fifo,6,6,36,42,0x2a7c…3f8e,0xad3c…a57c,mid,mid,4000.99853,1,1
+fifo,6,6,37,43,0x3160…3943,0x65f9…28d7,mid,mid,4000.00021,1,1
+fifo,6,6,38,44,0x5a07…c8bf,0xf94b…a532,mid,mid,3999.999328,1,1
+fifo,6,6,29,45,그 외,그 외 큰 주소,mid,hub,118.39929,5,0
+fifo,7,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+fifo,7,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120279.985668,1,1
+fifo,7,1,1,3,첫 지갑,0x3408…973b,mid,mid,111010.0,1,1
+fifo,7,1,1,4,첫 지갑,0x9a20…920d,mid,mid,111010.0,1,1
+fifo,7,2,3,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.997165,1,1
+fifo,7,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.15706,1,1
+fifo,7,2,4,7,0x9a20…920d,0xf467…fe3f,mid,mid,60100.0,1,1
+fifo,7,2,2,8,0xc7d6…229a,0xb3a9…a0a5,mid,mid,59175.825668,1,1
+fifo,7,2,4,9,0x9a20…920d,0x9409…48c5,mid,mid,50809.989099,1,1
+fifo,7,2,3,10,0x3408…973b,0x4d53…cace,mid,mid,49900.0,1,0
+fifo,7,3,9,11,0x9409…48c5,그 외,mid,mid,50721.082463,5,0
+fifo,7,3,5,11,0xf52b…c8f5,그 외,mid,mid,50008.986182,5,0
+fifo,7,3,8,11,0xb3a9…a0a5,그 외,mid,mid,36152.825667,4,0
+fifo,7,3,7,11,0xf467…fe3f,그 외,mid,mid,35798.966593,5,0
+fifo,7,3,6,11,0xeed2…887f,그 외,mid,mid,35003.146686,4,0
+fifo,7,3,10,11,0x4d53…cace,그 외,mid,mid,23898.995842,3,0
+fifo,7,3,7,12,0xf467…fe3f,0x1195…9682,mid,mid,16001.0,1,1
+fifo,7,3,10,13,0x4d53…cace,0xebec…0b00,mid,mid,15000.0,1,1
+fifo,7,3,6,14,0xeed2…887f,0x4724…5c46,mid,mid,15000.0,1,1
+fifo,7,3,7,15,0xf467…fe3f,0xc0f1…2ed3,mid,mid,11010.0,1,1
+fifo,7,3,10,16,0x4d53…cace,0x519a…ff27,mid,mid,11001.0,1,1
+fifo,7,3,8,17,0xb3a9…a0a5,0xdf27…6222,mid,mid,11001.0,1,0
+fifo,7,3,6,18,0xeed2…887f,0x99c1…1854,mid,mid,11001.0,1,0
+fifo,7,3,5,19,0xf52b…c8f5,0x1998…3dea,mid,mid,11001.0,1,0
+fifo,7,3,8,14,0xb3a9…a0a5,0x4724…5c46,mid,mid,10000.0,1,0
+fifo,7,4,11,20,그 외,그 외,mid,mid,175184.845149,76,0
+fifo,7,4,13,20,0xebec…0b00,그 외,mid,mid,29000.99412,13,0
+fifo,7,4,14,20,0x4724…5c46,그 외,mid,mid,17999.998719,4,0
+fifo,7,4,12,20,0x1195…9682,그 외,mid,mid,15406.9948,2,0
+fifo,7,4,15,20,0xc0f1…2ed3,그 외,mid,mid,11001.9989,2,0
+fifo,7,4,19,21,0x1998…3dea,0xc95a…c203,mid,mid,11000.998908,1,1
+fifo,7,4,17,22,0xdf27…6222,0xcfaa…6602,mid,mid,11000.998845,1,1
+fifo,7,4,16,23,0x519a…ff27,0x72fc…96df,mid,mid,11000.998761,1,1
+fifo,7,4,18,24,0x99c1…1854,0x7a98…2669,mid,mid,10950.0,1,1
+fifo,7,4,11,24,그 외,0x7a98…2669,mid,mid,10250.0,1,0
+fifo,7,4,11,25,그 외,0x111f…798a,mid,mid,7707.984181,1,0
+fifo,7,4,14,26,0x4724…5c46,0x0716…1b90,mid,mid,6999.999559,1,0
+fifo,7,4,11,22,그 외,0xcfaa…6602,mid,mid,5995.999181,1,0
+fifo,7,4,11,21,그 외,0xc95a…c203,mid,mid,4860.275123,1,0
+fifo,7,5,20,27,그 외,그 외,mid,mid,210278.924675,186,0
+fifo,7,5,24,27,0x7a98…2669,그 외,mid,mid,21199.982381,14,0
+fifo,7,5,21,27,0xc95a…c203,그 외,mid,mid,15861.270188,11,0
+fifo,7,5,23,28,0x72fc…96df,0x3927…2cb1,mid,mid,7800.99496,1,1
+fifo,7,5,25,29,0x111f…798a,0xf1d6…d405,mid,mid,7707.983782,1,1
+fifo,7,5,26,30,0x0716…1b90,0xa7f8…c304,mid,mid,6999.999118,1,1
+fifo,7,5,22,27,0xcfaa…6602,그 외,mid,mid,6999.998509,3,0
+fifo,7,5,22,31,0xcfaa…6602,0x18a2…6042,mid,mid,5995.998908,1,1
+fifo,7,5,20,32,그 외,0x3ddf…3507,mid,mid,4999.994548,1,0
+fifo,7,5,22,33,0xcfaa…6602,0x2a7c…3f8e,mid,mid,4000.998782,1,0
+fifo,7,5,20,34,그 외,0x3160…3943,mid,mid,4000.00063,1,0
+fifo,7,5,23,27,0x72fc…96df,그 외,mid,mid,3200.5,2,0
+fifo,7,6,27,35,그 외,그 외,mid,mid,141895.254052,819,0
+fifo,7,6,27,36,그 외,0x34c9…416e,mid,mid,21200.913776,15,0
+fifo,7,6,28,35,0x3927…2cb1,그 외,mid,mid,7800.99265,6,0
+fifo,7,6,27,37,그 외,0xa337…a1b9,mid,mid,6899.995908,7,0
+fifo,7,6,31,38,0x18a2…6042,0x86c6…d1bf,mid,mid,5995.998635,1,1
+fifo,7,6,27,39,그 외,0x245a…bc98,mid,mid,5401.997102,4,0
+fifo,7,6,32,39,0x3ddf…3507,0x245a…bc98,mid,mid,4999.994296,1,1
+fifo,7,6,33,40,0x2a7c…3f8e,0xad3c…a57c,mid,mid,4000.99853,1,1
+fifo,7,6,34,41,0x3160…3943,0x65f9…28d7,mid,mid,4000.00021,1,1
+fifo,7,6,27,42,그 외,0xf94b…a532,mid,mid,3999.999328,1,0
+fifo,7,6,27,43,그 외,그 외 큰 주소,mid,hub,118.39929,5,0
+fifo,7,7,35,44,그 외,그 외,mid,mid,112729.254149,1172,0
+fifo,7,7,35,45,그 외,0x0459…a904,mid,mid,11861.26372,10,0
+fifo,7,7,37,46,0xa337…a1b9,0x07fe…5657,mid,mid,6899.99574,1,1
+fifo,7,7,39,44,0x245a…bc98,그 외,mid,mid,6094.762568,34,0
+fifo,7,7,36,47,0x34c9…416e,0x267d…d6e2,mid,mid,4249.38426,1,1
+fifo,7,7,40,48,0xad3c…a57c,0x7c35…1110,mid,mid,4000.998278,1,1
+fifo,7,7,42,45,0xf94b…a532,0x0459…a904,mid,mid,3999.998992,1,1
+fifo,7,7,36,44,0x34c9…416e,그 외,mid,mid,2871.857734,78,0
+fifo,7,7,35,47,그 외,0x267d…d6e2,mid,mid,788.49,1,0
+fifo,7,7,35,49,그 외,그 외 큰 주소,mid,hub,120.950518,3,0
+fifo,8,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+fifo,8,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120279.985668,1,1
+fifo,8,1,1,3,첫 지갑,0x3408…973b,mid,mid,111010.0,1,1
+fifo,8,1,1,4,첫 지갑,0x9a20…920d,mid,mid,111010.0,1,1
+fifo,8,2,3,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.997165,1,1
+fifo,8,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.15706,1,1
+fifo,8,2,4,7,0x9a20…920d,0xf467…fe3f,mid,mid,60100.0,1,1
+fifo,8,2,2,8,0xc7d6…229a,0xb3a9…a0a5,mid,mid,59175.825668,1,1
+fifo,8,2,4,9,0x9a20…920d,그 외,mid,mid,50809.989099,1,0
+fifo,8,2,3,10,0x3408…973b,0x4d53…cace,mid,mid,49900.0,1,0
+fifo,8,3,9,11,그 외,그 외,mid,mid,50721.082463,5,0
+fifo,8,3,5,11,0xf52b…c8f5,그 외,mid,mid,50008.986182,5,0
+fifo,8,3,8,11,0xb3a9…a0a5,그 외,mid,mid,36152.825667,4,0
+fifo,8,3,7,11,0xf467…fe3f,그 외,mid,mid,35798.966593,5,0
+fifo,8,3,6,11,0xeed2…887f,그 외,mid,mid,35003.146686,4,0
+fifo,8,3,10,11,0x4d53…cace,그 외,mid,mid,23898.995842,3,0
+fifo,8,3,7,12,0xf467…fe3f,0x1195…9682,mid,mid,16001.0,1,1
+fifo,8,3,10,13,0x4d53…cace,0xebec…0b00,mid,mid,15000.0,1,1
+fifo,8,3,6,14,0xeed2…887f,0x4724…5c46,mid,mid,15000.0,1,1
+fifo,8,3,7,15,0xf467…fe3f,0xc0f1…2ed3,mid,mid,11010.0,1,1
+fifo,8,3,10,16,0x4d53…cace,0x519a…ff27,mid,mid,11001.0,1,0
+fifo,8,3,8,17,0xb3a9…a0a5,0xdf27…6222,mid,mid,11001.0,1,0
+fifo,8,3,6,18,0xeed2…887f,0x99c1…1854,mid,mid,11001.0,1,0
+fifo,8,3,5,19,0xf52b…c8f5,0x1998…3dea,mid,mid,11001.0,1,0
+fifo,8,3,8,14,0xb3a9…a0a5,0x4724…5c46,mid,mid,10000.0,1,0
+fifo,8,4,11,20,그 외,그 외,mid,mid,175184.845149,76,0
+fifo,8,4,13,20,0xebec…0b00,그 외,mid,mid,29000.99412,13,0
+fifo,8,4,14,20,0x4724…5c46,그 외,mid,mid,17999.998719,4,0
+fifo,8,4,12,20,0x1195…9682,그 외,mid,mid,15406.9948,2,0
+fifo,8,4,15,20,0xc0f1…2ed3,그 외,mid,mid,11001.9989,2,0
+fifo,8,4,19,21,0x1998…3dea,0xc95a…c203,mid,mid,11000.998908,1,1
+fifo,8,4,17,22,0xdf27…6222,0xcfaa…6602,mid,mid,11000.998845,1,1
+fifo,8,4,16,23,0x519a…ff27,0x72fc…96df,mid,mid,11000.998761,1,1
+fifo,8,4,18,24,0x99c1…1854,0x7a98…2669,mid,mid,10950.0,1,1
+fifo,8,4,11,24,그 외,0x7a98…2669,mid,mid,10250.0,1,0
+fifo,8,4,11,25,그 외,0x111f…798a,mid,mid,7707.984181,1,0
+fifo,8,4,14,26,0x4724…5c46,0x0716…1b90,mid,mid,6999.999559,1,0
+fifo,8,4,11,22,그 외,0xcfaa…6602,mid,mid,5995.999181,1,0
+fifo,8,4,11,21,그 외,0xc95a…c203,mid,mid,4860.275123,1,0
+fifo,8,5,20,27,그 외,그 외,mid,mid,210278.924675,186,0
+fifo,8,5,24,27,0x7a98…2669,그 외,mid,mid,21199.982381,14,0
+fifo,8,5,21,27,0xc95a…c203,그 외,mid,mid,15861.270188,11,0
+fifo,8,5,23,28,0x72fc…96df,0x3927…2cb1,mid,mid,7800.99496,1,1
+fifo,8,5,25,29,0x111f…798a,0xf1d6…d405,mid,mid,7707.983782,1,1
+fifo,8,5,26,30,0x0716…1b90,0xa7f8…c304,mid,mid,6999.999118,1,1
+fifo,8,5,22,27,0xcfaa…6602,그 외,mid,mid,6999.998509,3,0
+fifo,8,5,22,31,0xcfaa…6602,0x18a2…6042,mid,mid,5995.998908,1,1
+fifo,8,5,20,32,그 외,0x3ddf…3507,mid,mid,4999.994548,1,0
+fifo,8,5,22,33,0xcfaa…6602,0x2a7c…3f8e,mid,mid,4000.998782,1,0
+fifo,8,5,20,34,그 외,0x3160…3943,mid,mid,4000.00063,1,0
+fifo,8,5,23,27,0x72fc…96df,그 외,mid,mid,3200.5,2,0
+fifo,8,6,27,35,그 외,그 외,mid,mid,145895.25338,820,0
+fifo,8,6,27,36,그 외,0x34c9…416e,mid,mid,21200.913776,15,0
+fifo,8,6,28,35,0x3927…2cb1,그 외,mid,mid,7800.99265,6,0
+fifo,8,6,27,37,그 외,0xa337…a1b9,mid,mid,6899.995908,7,0
+fifo,8,6,31,38,0x18a2…6042,0x86c6…d1bf,mid,mid,5995.998635,1,1
+fifo,8,6,27,39,그 외,0x245a…bc98,mid,mid,5401.997102,4,0
+fifo,8,6,32,39,0x3ddf…3507,0x245a…bc98,mid,mid,4999.994296,1,1
+fifo,8,6,33,40,0x2a7c…3f8e,0xad3c…a57c,mid,mid,4000.99853,1,1
+fifo,8,6,34,41,0x3160…3943,0x65f9…28d7,mid,mid,4000.00021,1,1
+fifo,8,6,27,42,그 외,그 외 큰 주소,mid,hub,118.39929,5,0
+fifo,8,7,35,43,그 외,그 외,mid,mid,112729.254149,1172,0
+fifo,8,7,35,44,그 외,0x0459…a904,mid,mid,15861.262712,11,0
+fifo,8,7,37,45,0xa337…a1b9,0x07fe…5657,mid,mid,6899.99574,1,1
+fifo,8,7,39,43,0x245a…bc98,그 외,mid,mid,6094.155488,33,0
+fifo,8,7,36,46,0x34c9…416e,0x267d…d6e2,mid,mid,4249.38426,1,1
+fifo,8,7,40,47,0xad3c…a57c,0x7c35…1110,mid,mid,4000.998278,1,1
+fifo,8,7,36,43,0x34c9…416e,그 외,mid,mid,2871.857734,78,0
+fifo,8,7,35,46,그 외,0x267d…d6e2,mid,mid,788.49,1,0
+fifo,8,7,35,48,그 외,그 외 큰 주소,mid,hub,120.950518,3,0
+fifo,8,7,39,49,0x245a…bc98,0xc2f3…7da0,mid,mid,0.60708,1,0
+fifo,8,8,43,50,그 외,그 외,mid,mid,129271.646136,1411,0
+fifo,8,8,49,51,0xc2f3…7da0,0x38ba…a47f,mid,mid,15980.535369,1,1
+fifo,8,8,44,52,0x0459…a904,0xbb41…c3e7,mid,mid,14707.24536,1,1
+fifo,8,8,44,50,0x0459…a904,그 외,mid,mid,13712.35799,130,0
+fifo,8,8,46,53,0x267d…d6e2,0xcff3…b6ec,mid,mid,8801.66635,1,1
+fifo,8,8,43,54,그 외,그 외 큰 주소,mid,hub,7489.520428,93,0
+fifo,8,8,45,50,0x07fe…5657,그 외,mid,mid,6899.995532,1,0
+fifo,8,8,43,51,그 외,0x38ba…a47f,mid,mid,4948.91314,1,0
+fifo,8,8,49,50,0xc2f3…7da0,그 외,mid,mid,4560.586186,79,0
+fifo,9,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+fifo,9,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120279.985668,1,1
+fifo,9,1,1,3,첫 지갑,0x3408…973b,mid,mid,111010.0,1,1
+fifo,9,1,1,4,첫 지갑,0x9a20…920d,mid,mid,111010.0,1,1
+fifo,9,2,3,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.997165,1,1
+fifo,9,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.15706,1,1
+fifo,9,2,4,7,0x9a20…920d,0xf467…fe3f,mid,mid,60100.0,1,1
+fifo,9,2,2,8,0xc7d6…229a,0xb3a9…a0a5,mid,mid,59175.825668,1,1
+fifo,9,2,4,9,0x9a20…920d,그 외,mid,mid,50809.989099,1,0
+fifo,9,2,3,10,0x3408…973b,0x4d53…cace,mid,mid,49900.0,1,0
+fifo,9,3,9,11,그 외,그 외,mid,mid,50721.082463,5,0
+fifo,9,3,5,11,0xf52b…c8f5,그 외,mid,mid,50008.986182,5,0
+fifo,9,3,6,11,0xeed2…887f,그 외,mid,mid,46004.146686,5,0
+fifo,9,3,8,11,0xb3a9…a0a5,그 외,mid,mid,36152.825667,4,0
+fifo,9,3,7,11,0xf467…fe3f,그 외,mid,mid,35798.966593,5,0
+fifo,9,3,10,11,0x4d53…cace,그 외,mid,mid,23898.995842,3,0
+fifo,9,3,7,12,0xf467…fe3f,0x1195…9682,mid,mid,16001.0,1,1
+fifo,9,3,10,13,0x4d53…cace,0xebec…0b00,mid,mid,15000.0,1,1
+fifo,9,3,6,14,0xeed2…887f,0x4724…5c46,mid,mid,15000.0,1,1
+fifo,9,3,7,15,0xf467…fe3f,0xc0f1…2ed3,mid,mid,11010.0,1,1
+fifo,9,3,10,16,0x4d53…cace,0x519a…ff27,mid,mid,11001.0,1,0
+fifo,9,3,8,17,0xb3a9…a0a5,0xdf27…6222,mid,mid,11001.0,1,0
+fifo,9,3,5,18,0xf52b…c8f5,0x1998…3dea,mid,mid,11001.0,1,0
+fifo,9,3,8,14,0xb3a9…a0a5,0x4724…5c46,mid,mid,10000.0,1,0
+fifo,9,4,11,19,그 외,그 외,mid,mid,196384.845149,78,0
+fifo,9,4,13,19,0xebec…0b00,그 외,mid,mid,29000.99412,13,0
+fifo,9,4,14,19,0x4724…5c46,그 외,mid,mid,17999.998719,4,0
+fifo,9,4,12,19,0x1195…9682,그 외,mid,mid,15406.9948,2,0
+fifo,9,4,15,19,0xc0f1…2ed3,그 외,mid,mid,11001.9989,2,0
+fifo,9,4,18,20,0x1998…3dea,0xc95a…c203,mid,mid,11000.998908,1,1
+fifo,9,4,17,21,0xdf27…6222,0xcfaa…6602,mid,mid,11000.998845,1,1
+fifo,9,4,16,22,0x519a…ff27,0x72fc…96df,mid,mid,11000.998761,1,1
+fifo,9,4,11,23,그 외,0x111f…798a,mid,mid,7707.984181,1,0
+fifo,9,4,14,24,0x4724…5c46,0x0716…1b90,mid,mid,6999.999559,1,0
+fifo,9,4,11,21,그 외,0xcfaa…6602,mid,mid,5995.999181,1,0
+fifo,9,4,11,20,그 외,0xc95a…c203,mid,mid,4860.275123,1,0
+fifo,9,5,19,25,그 외,그 외,mid,mid,235478.907686,201,0
+fifo,9,5,20,25,0xc95a…c203,그 외,mid,mid,15861.270188,11,0
+fifo,9,5,22,26,0x72fc…96df,0x3927…2cb1,mid,mid,7800.99496,1,1
+fifo,9,5,23,27,0x111f…798a,0xf1d6…d405,mid,mid,7707.983782,1,1
+fifo,9,5,24,28,0x0716…1b90,0xa7f8…c304,mid,mid,6999.999118,1,1
+fifo,9,5,21,25,0xcfaa…6602,그 외,mid,mid,6999.998509,3,0
+fifo,9,5,21,29,0xcfaa…6602,0x18a2…6042,mid,mid,5995.998908,1,0
+fifo,9,5,19,30,그 외,0x3ddf…3507,mid,mid,4999.994548,1,0
+fifo,9,5,21,31,0xcfaa…6602,0x2a7c…3f8e,mid,mid,4000.998782,1,0
+fifo,9,5,22,25,0x72fc…96df,그 외,mid,mid,3200.5,2,0
+fifo,9,6,25,32,그 외,그 외,mid,mid,149895.25359,821,0
+fifo,9,6,25,33,그 외,0x34c9…416e,mid,mid,21200.913776,15,0
+fifo,9,6,26,32,0x3927…2cb1,그 외,mid,mid,7800.99265,6,0
+fifo,9,6,25,34,그 외,0xa337…a1b9,mid,mid,6899.995908,7,0
+fifo,9,6,29,35,0x18a2…6042,0x86c6…d1bf,mid,mid,5995.998635,1,1
+fifo,9,6,25,36,그 외,0x245a…bc98,mid,mid,5401.997102,4,0
+fifo,9,6,30,36,0x3ddf…3507,0x245a…bc98,mid,mid,4999.994296,1,1
+fifo,9,6,31,37,0x2a7c…3f8e,0xad3c…a57c,mid,mid,4000.99853,1,1
+fifo,9,6,25,38,그 외,그 외 큰 주소,mid,hub,118.39929,5,0
+fifo,9,7,32,39,그 외,그 외,mid,mid,112729.254149,1172,0
+fifo,9,7,32,40,그 외,0x0459…a904,mid,mid,15861.262712,11,0
+fifo,9,7,34,41,0xa337…a1b9,0x07fe…5657,mid,mid,6899.99574,1,1
+fifo,9,7,36,39,0x245a…bc98,그 외,mid,mid,6094.155488,33,0
+fifo,9,7,33,42,0x34c9…416e,0x267d…d6e2,mid,mid,4249.38426,1,1
+fifo,9,7,37,43,0xad3c…a57c,0x7c35…1110,mid,mid,4000.998278,1,1
+fifo,9,7,33,39,0x34c9…416e,그 외,mid,mid,2871.857734,78,0
+fifo,9,7,32,42,그 외,0x267d…d6e2,mid,mid,788.49,1,0
+fifo,9,7,32,44,그 외,그 외 큰 주소,mid,hub,120.950518,3,0
+fifo,9,7,36,45,0x245a…bc98,0xc2f3…7da0,mid,mid,0.60708,1,0
+fifo,9,8,39,46,그 외,그 외,mid,mid,122851.809509,1409,0
+fifo,9,8,45,47,0xc2f3…7da0,0x38ba…a47f,mid,mid,15980.535369,1,1
+fifo,9,8,40,48,0x0459…a904,0xbb41…c3e7,mid,mid,14707.24536,1,1
+fifo,9,8,40,46,0x0459…a904,그 외,mid,mid,13712.35799,130,0
+fifo,9,8,42,49,0x267d…d6e2,0xcff3…b6ec,mid,mid,8801.66635,1,1
+fifo,9,8,39,50,그 외,그 외 큰 주소,mid,hub,7489.520428,93,0
+fifo,9,8,41,46,0x07fe…5657,그 외,mid,mid,6899.995532,1,0
+fifo,9,8,39,51,그 외,0x6c35…4758,mid,mid,6419.836627,2,0
+fifo,9,8,39,47,그 외,0x38ba…a47f,mid,mid,4948.91314,1,0
+fifo,9,8,45,46,0xc2f3…7da0,그 외,mid,mid,4559.979148,78,0
+fifo,9,8,45,51,0xc2f3…7da0,0x6c35…4758,mid,mid,0.607038,1,0
+fifo,9,9,46,52,그 외,그 외,mid,mid,100095.544914,826,0
+fifo,9,9,47,53,0x38ba…a47f,0x126b…465f,mid,mid,39687.742809,1,1
+fifo,9,9,49,52,0xcff3…b6ec,그 외,mid,mid,25600.201458,85,0
+fifo,9,9,48,54,0xbb41…c3e7,0xd4e3…23ba,mid,mid,14707.21906,1,1
+fifo,9,9,46,55,그 외,그 외 큰 주소,mid,hub,9507.518836,73,0
+fifo,9,9,51,56,0x6c35…4758,0x4456…6efa,mid,mid,6420.44272,1,1
+fifo,9,9,46,53,그 외,0x126b…465f,mid,mid,1348.38174,1,0
+fifo,10,0,0,1,업비트 지갑,첫 지갑,mid,mid,342000.0,1,1
+fifo,10,1,1,2,첫 지갑,0xc7d6…229a,mid,mid,120279.985668,1,1
+fifo,10,1,1,3,첫 지갑,0x3408…973b,mid,mid,111010.0,1,1
+fifo,10,1,1,4,첫 지갑,0x9a20…920d,mid,mid,111010.0,1,1
+fifo,10,2,3,5,0x3408…973b,0xf52b…c8f5,mid,mid,61009.997165,1,1
+fifo,10,2,2,6,0xc7d6…229a,0xeed2…887f,mid,mid,61004.15706,1,1
+fifo,10,2,4,7,0x9a20…920d,0xf467…fe3f,mid,mid,60100.0,1,1
+fifo,10,2,2,8,0xc7d6…229a,그 외,mid,mid,59175.825668,1,0
+fifo,10,2,4,8,0x9a20…920d,그 외,mid,mid,50809.989099,1,0
+fifo,10,2,3,9,0x3408…973b,0x4d53…cace,mid,mid,49900.0,1,0
+fifo,10,3,8,10,그 외,그 외,mid,mid,86873.90813,9,0
+fifo,10,3,5,10,0xf52b…c8f5,그 외,mid,mid,50008.986182,5,0
+fifo,10,3,7,10,0xf467…fe3f,그 외,mid,mid,46808.966593,6,0
+fifo,10,3,6,10,0xeed2…887f,그 외,mid,mid,46004.146686,5,0
+fifo,10,3,9,10,0x4d53…cace,그 외,mid,mid,23898.995842,3,0
+fifo,10,3,7,11,0xf467…fe3f,0x1195…9682,mid,mid,16001.0,1,1
+fifo,10,3,9,12,0x4d53…cace,0xebec…0b00,mid,mid,15000.0,1,1
+fifo,10,3,6,13,0xeed2…887f,0x4724…5c46,mid,mid,15000.0,1,1
+fifo,10,3,9,14,0x4d53…cace,0x519a…ff27,mid,mid,11001.0,1,0
+fifo,10,3,5,15,0xf52b…c8f5,0x1998…3dea,mid,mid,11001.0,1,0
+fifo,10,3,8,16,그 외,0xdf27…6222,mid,mid,11001.0,1,0
+fifo,10,3,8,13,그 외,0x4724…5c46,mid,mid,10000.0,1,0
+fifo,10,4,10,17,그 외,그 외,mid,mid,207386.844049,80,0
+fifo,10,4,12,17,0xebec…0b00,그 외,mid,mid,29000.99412,13,0
+fifo,10,4,13,17,0x4724…5c46,그 외,mid,mid,17999.998719,4,0
+fifo,10,4,11,17,0x1195…9682,그 외,mid,mid,15406.9948,2,0
+fifo,10,4,15,18,0x1998…3dea,0xc95a…c203,mid,mid,11000.998908,1,1
+fifo,10,4,16,19,0xdf27…6222,0xcfaa…6602,mid,mid,11000.998845,1,1
+fifo,10,4,14,20,0x519a…ff27,0x72fc…96df,mid,mid,11000.998761,1,1
+fifo,10,4,10,21,그 외,0x111f…798a,mid,mid,7707.984181,1,0
+fifo,10,4,13,22,0x4724…5c46,0x0716…1b90,mid,mid,6999.999559,1,0
+fifo,10,4,10,19,그 외,0xcfaa…6602,mid,mid,5995.999181,1,0
+fifo,10,4,10,18,그 외,0xc95a…c203,mid,mid,4860.275123,1,0
+fifo,10,5,17,23,그 외,그 외,mid,mid,235478.907686,201,0
+fifo,10,5,18,23,0xc95a…c203,그 외,mid,mid,15861.270188,11,0
+fifo,10,5,20,24,0x72fc…96df,0x3927…2cb1,mid,mid,7800.99496,1,1
+fifo,10,5,21,25,0x111f…798a,0xf1d6…d405,mid,mid,7707.983782,1,1
+fifo,10,5,22,26,0x0716…1b90,0xa7f8…c304,mid,mid,6999.999118,1,1
+fifo,10,5,19,23,0xcfaa…6602,그 외,mid,mid,6999.998509,3,0
+fifo,10,5,19,27,0xcfaa…6602,0x18a2…6042,mid,mid,5995.998908,1,0
+fifo,10,5,17,28,그 외,0x3ddf…3507,mid,mid,4999.994548,1,0
+fifo,10,5,19,29,0xcfaa…6602,0x2a7c…3f8e,mid,mid,4000.998782,1,0
+fifo,10,5,20,23,0x72fc…96df,그 외,mid,mid,3200.5,2,0
+fifo,10,6,23,30,그 외,그 외,mid,mid,149895.25359,821,0
+fifo,10,6,23,31,그 외,0x34c9…416e,mid,mid,21200.913776,15,0
+fifo,10,6,24,30,0x3927…2cb1,그 외,mid,mid,7800.99265,6,0
+fifo,10,6,23,32,그 외,0xa337…a1b9,mid,mid,6899.995908,7,0
+fifo,10,6,27,33,0x18a2…6042,0x86c6…d1bf,mid,mid,5995.998635,1,1
+fifo,10,6,23,34,그 외,0x245a…bc98,mid,mid,5401.997102,4,0
+fifo,10,6,28,34,0x3ddf…3507,0x245a…bc98,mid,mid,4999.994296,1,1
+fifo,10,6,29,35,0x2a7c…3f8e,0xad3c…a57c,mid,mid,4000.99853,1,1
+fifo,10,6,23,36,그 외,그 외 큰 주소,mid,hub,118.39929,5,0
+fifo,10,7,30,37,그 외,그 외,mid,mid,112729.254149,1172,0
+fifo,10,7,30,38,그 외,0x0459…a904,mid,mid,15861.262712,11,0
+fifo,10,7,32,39,0xa337…a1b9,0x07fe…5657,mid,mid,6899.99574,1,1
+fifo,10,7,34,37,0x245a…bc98,그 외,mid,mid,6094.155488,33,0
+fifo,10,7,31,40,0x34c9…416e,0x267d…d6e2,mid,mid,4249.38426,1,1
+fifo,10,7,35,41,0xad3c…a57c,0x7c35…1110,mid,mid,4000.998278,1,1
+fifo,10,7,31,37,0x34c9…416e,그 외,mid,mid,2871.857734,78,0
+fifo,10,7,30,40,그 외,0x267d…d6e2,mid,mid,788.49,1,0
+fifo,10,7,30,42,그 외,그 외 큰 주소,mid,hub,120.950518,3,0
+fifo,10,7,34,43,0x245a…bc98,0xc2f3…7da0,mid,mid,0.60708,1,0
+fifo,10,8,37,44,그 외,그 외,mid,mid,122851.809509,1409,0
+fifo,10,8,43,45,0xc2f3…7da0,0x38ba…a47f,mid,mid,15980.535369,1,1
+fifo,10,8,38,46,0x0459…a904,0xbb41…c3e7,mid,mid,14707.24536,1,1
+fifo,10,8,38,44,0x0459…a904,그 외,mid,mid,13712.35799,130,0
+fifo,10,8,40,47,0x267d…d6e2,0xcff3…b6ec,mid,mid,8801.66635,1,1
+fifo,10,8,37,48,그 외,그 외 큰 주소,mid,hub,7489.520428,93,0
+fifo,10,8,39,44,0x07fe…5657,그 외,mid,mid,6899.995532,1,0
+fifo,10,8,37,49,그 외,0x6c35…4758,mid,mid,6419.836627,2,0
+fifo,10,8,37,45,그 외,0x38ba…a47f,mid,mid,4948.91314,1,0
+fifo,10,8,43,44,0xc2f3…7da0,그 외,mid,mid,4559.979148,78,0
+fifo,10,8,43,49,0xc2f3…7da0,0x6c35…4758,mid,mid,0.607038,1,0
+fifo,10,9,44,50,그 외,그 외,mid,mid,97841.652116,825,0
+fifo,10,9,45,51,0x38ba…a47f,0x126b…465f,mid,mid,39687.742809,1,1
+fifo,10,9,47,50,0xcff3…b6ec,그 외,mid,mid,25600.201458,85,0
+fifo,10,9,46,52,0xbb41…c3e7,0xd4e3…23ba,mid,mid,14707.21906,1,1
+fifo,10,9,44,53,그 외,그 외 큰 주소,mid,hub,9507.518836,73,0
+fifo,10,9,49,54,0x6c35…4758,0x4456…6efa,mid,mid,6420.44272,1,1
+fifo,10,9,44,55,그 외,0x6728…4611,mid,mid,2253.892798,1,0
+fifo,10,9,44,51,그 외,0x126b…465f,mid,mid,1348.38174,1,0
+fifo,10,10,50,56,그 외,그 외,mid,hop,100037.539733,741,0
+fifo,10,10,51,56,0x126b…465f,그 외,mid,hop,33659.72801,110,0
+fifo,10,10,55,57,0x6728…4611,0xd328…00ef,mid,hop,14632.298518,1,1
+fifo,10,10,52,56,0xd4e3…23ba,그 외,mid,hop,13954.374958,44,0
+fifo,10,10,54,56,0x4456…6efa,그 외,mid,hop,10964.768022,98,0
+fifo,10,10,51,58,0x126b…465f,0x4251…c92c,mid,hop,10146.656944,1,1
+fifo,10,10,50,59,그 외,그 외 큰 주소,mid,hub,8618.089346,156,0
+fifo,10,10,50,58,그 외,0x4251…c92c,mid,hop,829.156451,1,0

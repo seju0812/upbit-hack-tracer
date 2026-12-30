@@ -1,0 +1,151 @@
+{
+ "verdict": "합격",
+ "published": "2026-12-30 09:22:29 KST",
+ "passed": [
+  "통과",
+  "통과",
+  "통과"
+ ],
+ "stolen_eth": 342000,
+ "need_found": 13,
+ "need_wins": 19,
+ "found": {
+  "haircut": 14,
+  "fifo": 14,
+  "poison": 22
+ },
+ "answers": 25,
+ "wins": 20,
+ "controls": 20,
+ "weak": 7,
+ "weak_limit": 1000,
+ "touched": {
+  "haircut": 5940,
+  "fifo": 5265,
+  "poison": 24734
+ },
+ "wei": {
+  "haircut": {
+   "hub": "94000349924234978779316",
+   "hop": "232934814049823321083388",
+   "held": "14974543691787867914466",
+   "dust": "82193343414485759658",
+   "fee": "8098990739346463172",
+   "total": "342000000000000000000000"
+  },
+  "fifo": {
+   "hub": "90387727187036364350884",
+   "hop": "236810387156440899273987",
+   "held": "14772381567750635977029",
+   "dust": "21415311839571372396",
+   "fee": "8088776932529025704",
+   "total": "342000000000000000000000"
+  },
+  "poison": {
+   "hub": "376078093923632777755430",
+   "hop": "433780755083904583428190",
+   "held": "933103934773572879213097",
+   "dust": "911047567421959247607",
+   "fee": "0",
+   "total": "1743873831348532199644324"
+  }
+ },
+ "branches": [
+  {
+   "eth": 120280.16,
+   "want": 120280
+  },
+  {
+   "eth": 111010.0,
+   "want": 111010
+  },
+  {
+   "eth": 111010.0,
+   "want": 111010
+  }
+ ],
+ "max_hop": 10,
+ "hub_n": 1000,
+ "min_eth": "0.1",
+ "days": 217,
+ "period": [
+  "2019-11-27",
+  "2020-06-30"
+ ],
+ "tx_count": 159153124,
+ "upbit": "0x5e032243d507c743b061ef021e2ec7fcc6d3ab89",
+ "first": "0xa09871aeadf4994ca12f5c0b6056bbd1d343c029",
+ "locks": [
+  {
+   "time": "2026-12-30 09:05:18 KST",
+   "sha256": "80ef1a470954bb11cc1414c09f320640d3dce3f40d2f9be9d974b0b4bafbc3c0",
+   "file": "engine.py"
+  },
+  {
+   "time": "2026-12-30 09:05:18 KST",
+   "sha256": "662207bb0b834dff1482c71542369bb4eb195abc7876c4aeea5a18b334ed1cac",
+   "file": "reduce.py"
+  },
+  {
+   "time": "2026-12-30 09:05:18 KST",
+   "sha256": "00a454201720f99840d479957efe531cfef8a843d27da4bd15909fe3f04dbcbf",
+   "file": "run_test.py"
+  },
+  {
+   "time": "2026-12-30 09:05:18 KST",
+   "sha256": "f480f7bc562eb346706c5af250e29283b02578df1b3993e4272ebd580b20de0d",
+   "file": "test_rules.md"
+  }
+ ],
+ "arrived": {
+  "total_wei": "1375447614961195397080",
+  "by_exchange": [
+   {
+    "name": "Binance",
+    "all": 12,
+    "found": 11
+   },
+   {
+    "name": "Huobi",
+    "all": 3,
+    "found": 0
+   },
+   {
+    "name": "Switchain",
+    "all": 1,
+    "found": 1
+   },
+   {
+    "name": "60cek",
+    "all": 1,
+    "found": 1
+   },
+   {
+    "name": "LATOKEN",
+    "all": 8,
+    "found": 1
+   }
+  ],
+  "senders": 17,
+  "shared": {
+   "address": "0x82f4…e862",
+   "count": 6,
+   "exchange": "Binance",
+   "each": 20
+  },
+  "relay": {
+   "exchange": "60cek",
+   "count": 2,
+   "to": "Binance",
+   "eth": 446.700522
+  }
+ },
+ "weakest": {
+  "address": "0xa65989400e04050882d6456919d723266fe2a3a9",
+  "eth": 0.27692365492060933
+ },
+ "seen_before": {
+  "address": "0x31932e7fd5e7265180bb085ccf9867fddc106be3",
+  "eth": "0.001271"
+ }
+}
