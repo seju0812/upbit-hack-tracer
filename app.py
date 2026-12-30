@@ -1,4 +1,4 @@
-"""2019년 업비트 해킹 자금 추적기 화면. dashboard_data 폴더의 작은 자료만 읽음."""
+"""거래소 해킹 자금 추적기 화면. dashboard_data 폴더의 작은 자료만 읽음."""
 import json
 from html import escape
 from pathlib import Path
@@ -14,7 +14,7 @@ NAME = {"hub": "큰 주소 도착", "hop": "열 번째에서 멈춤", "held": "�
 RULE = {"haircut": "섞인 비율만큼", "fifo": "먼저 들어온 돈부터", "poison": "전부 의심"}
 RULE = {r: f"{name}({r})" for r, name in RULE.items()}      # 한국어 이름을 앞에
 
-st.set_page_config(page_title="2019년 업비트 해킹 자금 추적기", layout="wide")
+st.set_page_config(page_title="거래소 해킹 자금 추적기", layout="wide")
 S = json.loads((DATA / "summary.json").read_text(encoding="utf-8"))
 load = lambda name, **kw: pd.read_csv(DATA / name, **kw)
 answers, controls, stages = load("answers.csv"), load("controls.csv"), load("stages.csv")
@@ -154,12 +154,13 @@ def flow_chart(rows, height, key, columns):
 
 
 # ---------- 화면 ----------
-st.title("2019년 업비트 해킹 자금 추적기")
-st.markdown(f"사라진 {S['stolen_eth']:,} ETH는 어디까지 갔을까? 이더리움 공개 장부로 따라간 기록")
+st.title("거래소 해킹 자금 추적기")
+st.markdown("업비트(2019)와 바이비트(2025)에서 도난당한 이더가 어디까지 갔는지 공개 장부로 따라간 기록")
 st.html("<div class='note'><b>여기 나온 주소의 주인이 범인이라는 뜻이 아니다.</b> 장부에는 도난이라는 표시가 없고, 규칙으로 계산한 추정이다.</div>")
-tabs = st.tabs(["한눈에", "돈의 길", "규칙을 바꾸면", "시험 결과", "방법과 한계"])
+tabs = st.tabs(["한눈에", "돈의 길", "규칙을 바꾸면", "시험 결과", "방법과 한계", "두 번째 사건: 바이비트"])
 
 with tabs[0]:
+    st.markdown("앞의 다섯 탭은 2019년 업비트 사건이고, 바이비트는 마지막 탭에 있다.")
     st.html(f"""<div class='cards'>
       <div class='card'><span>따라간 돈</span><b>{S['stolen_eth']:,} ETH</b><span>ETH는 이더리움의 돈 단위</span></div>
       <div class='card'><span>답안지 {S['answers']}개 중</span><b>{S['found']['haircut']}개 찾음</b><span>필요 {S['need_found']}개</span></div>
@@ -310,3 +311,107 @@ with tabs[4]:
     cautions()
     st.header("출처")
     st.markdown("\n".join(f"- {n}: [{u}]({u})" for n, u in SOURCES))
+
+# ---------- 두 번째 사건: 바이비트 ----------
+with tabs[5]:
+    B = json.loads((DATA / "bybit" / "summary.json").read_text(encoding="utf-8"))
+    steps = load("bybit/hops.csv")
+    two = lambda w: f"{int(w) / E:,.2f}"
+    bw = {k: int(v) for k, v in B["wei"].items()}
+    b_part = {"hub": bw["hub"] / E, "hop": bw["hop"] / E, "held": bw["held"] / E, "rest": (bw["dust"] + bw["fee"]) / E}
+    b_share = {k: 100 * v / (bw["total"] / E) for k, v in b_part.items()}
+    b_name = {"hub": "큰 주소 도착", "hop": "열 번에서 멈춤", "held": "지갑에 머묾", "rest": "나머지(작아서 멈춤과 수수료)"}
+    hour = lambda t: t.split()[1]
+
+    st.header("바이비트에서도 통했을까?")
+    st.html("<div class='big'>업비트에서 만든 방법을 2025년 바이비트 해킹에 한 번 써 봤고, 미리 정한 기준 3개를 모두 통과했다.</div>"
+            "<div class='big' style='margin-top:.6rem'>다만 답안지도 돈의 흐름을 따라가 만든 목록일 수 있어서, 많이 겹치는 것이 추적이 정확하다는 증명은 아니다.</div>")
+    st.markdown("**답안지**는 바이비트가 안내한 해킹 주소 목록이고, **비교 지갑**은 같은 때 큰돈을 받은 다른 지갑이다. "
+                "**이더**(ETH)는 이더리움의 돈 단위다.")
+
+    st.header("미리 정한 기준 3개")
+    mark = [("✓ " if x == "통과" else "✗ ") + x for x in B["passed"]]
+    st.html(f"""<style>.st-key-bybit .card b {{font-size: 1.5rem;}} .st-key-bybit .card p {{margin: .5rem 0 0; font-size: .95rem; line-height: 1.55;}}
+      .st-key-bybit .card .weak {{border-top: 1px solid {LINE}; padding-top: .5rem;}}</style>""")
+    with st.container(key="bybit"):
+        st.html(f"""<div class='cards'>
+      <div class='card'><span>기준 1. 돈의 합계 · {mark[0]}</span><b>{two(bw['total'])} 이더</b>
+        <p class='weak'><strong>약점:</strong> 계산이 새지 않았다는 뜻이지, 길이 맞다는 뜻은 아니다.</p>
+        <p>출발한 돈은 {two(B['start_wei'])} 이더다. 약 {round(int(B['overlap_wei']) / E)} 이더는 겹친 돈을 한 번만 세서 빠졌다.</p></div>
+      <div class='card'><span>기준 2. 답안지 · {mark[1]}</span><b>{B['left']:,}개 중 {B['found']:,}개 찾음 ({100 * B['found'] / B['left']:.1f}%)</b>
+        <p class='weak'><strong>약점:</strong> 답안지를 어떻게 만들었는지 확인하지 못했다. 찾은 것 중 {B['found_starts']}개는 출발 지갑이라 저절로 찾은 것이다.</p>
+        <p>필요한 수는 {B['need']:,}개였다. 출발 지갑에서 처음 나뉜 {B['branch_total']}갈래의 금액도 모두 맞았다.</p></div>
+      <div class='card'><span>기준 3. 비교 지갑 · {mark[2]}</span><b>비교 지갑 {B['controls']}개 모두보다 많이 찾음</b>
+        <p class='weak'><strong>약점:</strong> 비교 지갑이 찾은 수가 {'모두 0개' if not any(B['control_found']) else '0개가 아닌 것도 있'}이고 {B['weak']}개는 거래가 {B['weak_limit']:,}건이 안 되는 약한 상대라, 쉬운 비교였을 수 있다.</p>
+        <p>필요한 수는 {B['need_wins']}개였다.</p></div></div>""")
+
+    st.header("돈은 어디에서 멈췄나")
+    st.html(f"<div class='big'>큰 주소에 닿은 돈: 바이비트 약 {b_share['hub']:.0f}%, 업비트 {share['haircut']['hub']:.1f}%</div>")
+    st.markdown(f"**큰 주소**는 거래 상대가 {S['hub_n']:,}곳 이상인 주소다. 거래소처럼 여러 사람의 돈이 섞였을 수 있어 여기서 멈춘다. "
+                f"두 사건 모두 {RULE['haircut']} 규칙으로 계산했다. 섞인 돈이 나갈 때 훔친 돈도 섞인 비율만큼 나간다고 보는 규칙이다. "
+                "열 번에서 멈춤은 출발 지갑에서 열 번 옮겨진 지갑에 도착해 더 따라가지 않았다는 뜻이다.")
+    st.html(" &nbsp; ".join(f"<span class='s'><span class='dot' style='background:{COLOR[k]}'></span>{n}</span>" for k, n in b_name.items()))
+    fig = go.Figure()
+    for y, name, parts, shares in ((1, "업비트 (2019년)", part["haircut"], share["haircut"]), (0, "바이비트 (2025년)", b_part, b_share)):
+        left = 0
+        fig.add_annotation(x=0, y=y + .2, text=f"<b>{name}</b>", showarrow=False, xanchor="left", yanchor="bottom", font_size=14)
+        for k in COLOR:
+            v = shares[k]
+            fig.add_bar(x=[v], y=[y], base=left, width=.34, orientation="h", marker=dict(color=COLOR[k], line=dict(color="white", width=1.5)),
+                        hovertemplate=f"{name}<br>{b_name[k]}<br>{small(parts[k])} 이더 ({v:.2f}%)<extra></extra>")
+            left += v
+    draw(fig, 220, barmode="overlay", xaxis=dict(visible=False, range=[0, 100.5], fixedrange=True), yaxis=dict(visible=False, range=[-.25, 1.55], fixedrange=True))
+    first_day, last_day = map(pd.Timestamp, B["period"])
+    st.markdown(f"두 사건은 자료 기간이 다르다. 업비트는 {S['days']}일, 바이비트는 {(last_day - first_day).days + 1}일이다. "
+                "큰 주소인지도 그 기간의 거래 상대 수로 정했고, "
+                f"바이비트의 '지갑에 머묾'은 {last_day.year}년 {last_day.month}월 {last_day.day}일까지의 모습이다. "
+                "그래서 두 비율의 차이가 모두 해커의 행동 차이라고 말할 수는 없다.")
+    cell = lambda p, q, k: f"{q[k]:.{1 if q[k] >= 1 else 2}f}%<br>{small(p[k])} 이더"
+    table(["멈춘 곳", "업비트", "바이비트"], [[f"<span class='s'><span class='dot' style='background:{COLOR[k]}'></span>{b_name[k]}</span>",
+                                      cell(part["haircut"], share["haircut"], k), cell(b_part, b_share, k)] for k in COLOR], ["", "n", "n"])
+    st.html("<div class='big'>큰 주소 뒤로 돈이 어디로 갔는지는 이 방법으로 알 수 없다.</div>")
+
+    st.header("답안지 주소를 몇 번째 지갑에서 찾았나")
+    st.markdown(f"0번째는 출발 지갑이고, 돈이 한 번 옮겨질 때마다 1씩 늘어난다. 막대를 모두 더하면 {steps.found.sum():,}개다. "
+                f"1번째가 {steps.found[1]}개뿐인 것은 처음 나뉜 {B['branch_total']}곳을 답안지에서 미리 뺐기 때문이다.")
+    fig = go.Figure(go.Bar(x=steps.hop, y=steps.found, marker=dict(color="#4a4a4a", line_width=0), text=[f"{n:,}" for n in steps.found], textposition="outside",
+                           textangle=0, textfont_size=11, constraintext="none", cliponaxis=False, hovertemplate="%{x}번째 지갑<br>%{y:,}개<extra></extra>"))
+    draw(fig, 340, bargap=.3, margin=dict(l=8, r=8, t=30, b=8), xaxis=dict(title="몇 번째 지갑", dtick=1, fixedrange=True, automargin=True),
+         yaxis=dict(visible=False, fixedrange=True, range=[0, steps.found.max() * 1.1]),
+         annotations=[dict(x=0, y=1.09, xref="paper", yref="paper", text="찾은 주소 수", showarrow=False, xanchor="left")])
+
+    st.header("우리가 너무 넓게 찾았나")
+    st.html(f"""<div class='cards'>
+      <div class='card'><span>돈이 닿은 주소 {B['touched']:,}개 중</span><b>{B['touched_answers']:,}개 ({100 * B['touched_answers'] / B['touched']:.1f}%)</b><span>빼기 전 답안지에 있다</span></div>
+      <div class='card' style='display:flex;align-items:center'><div>답안지가 비슷한 방법으로 만들어졌다면 당연히 높게 나온다.</div></div></div>""")
+
+    st.header(f"못 찾은 {B['missed']:,}개")
+    st.markdown(f"- {B['never_received']:,}개는 이 기간에 이더를 직접 받은 적이 없다.\n"
+                f"- {B['missed'] - B['never_received']:,}개는 이더를 직접 받았는데도 놓쳤다. 이유는 아직 모른다.")
+
+    st.header("규칙과 시각")
+    st.caption(f"한국 시간, {B['published'].split()[0]}. 잠근다는 것은 결과를 보기 전에 정해 두고 바꾸지 않는다는 뜻이다.")
+    table(["한 일", "시각"], [["기준을 잠금", hour(B["criteria_locked"])], ["코드와 규칙을 잠금", hour(B["code_locked"])], ["결과를 공개함", hour(B["published"])]], ["", "n"])
+    st.markdown(f"기준을 잠근 {hour(B['criteria_locked'])}의 근거는 공개하지 않은 작업 기록에 있다. 나머지 두 시각은 내 컴퓨터가 남긴 기록이다.")
+    st.markdown(f"**업비트 때와 달라진 규칙**\n"
+                "- 출발이 한 곳이 아니라 두 곳이다. 둘째 지갑에는 훔친 다른 코인을 바꾼 이더가 세 번에 나뉘어 들어왔다.\n"
+                f"- 확인한 첫 갈래가 {len(S['branches'])}곳에서 {B['branch_total']}곳으로 바뀌었다.\n"
+                f"- 처음 나뉜 {B['branch_total']}곳은 답안지에서 뺐다.\n"
+                f"- 이 기간({B['period'][0]} ~ {B['period'][1]}) 거래에 안 나오는 주소도 답안지에서 뺐다. 그래서 {B['answers']:,}개가 {B['left']:,}개로 줄었다.\n"
+                "- 비교 지갑을 고를 때, 해킹 돈이 닿았다는 이유로는 빼지 않았다.")
+    st.markdown(f"멈추는 규칙과 합격선(답안지의 절반 넘게, 비교 지갑 {B['controls']}개 중 {B['need_wins']}개 이상)은 업비트와 같다.")
+
+    st.header("나머지 한계")
+    st.markdown("- 컨트랙트(자동으로 움직이는 프로그램) 안쪽 이동, 다른 코인, 다른 체인(다른 장부)은 못 따라간다.\n"
+                "- blob 수수료(큰 자료를 올릴 때 따로 내는 수수료)는 자료에 없다.\n"
+                f"- 답안지는 {B['answers_saved']}에 받은 목록이라, {B['period'][1]} 뒤에 더해진 주소가 섞였을 수 있다.\n"
+                "- 바이비트 지갑은 1개만 알아서 그것만 뺐다.\n"
+                "- 주소의 주인이 범인이라는 뜻이 아니다.")
+
+    st.header("바이비트 자료의 출처")
+    st.markdown("\n".join(f"- {n}: [{u}]({u})" for n, u in (
+        ("거래 자료(AWS 공개 자료)", "https://registry.opendata.aws/aws-public-blockchain/"),
+        ("출발 지갑과 첫 갈래(SlowMist)", "https://slowmist.medium.com/slowmist-hacker-techniques-and-questions-behind-bybits-nearly-1-5-billion-theft-09f0b59da2e2"),
+        ("답안지 안내 문서", "https://docs.lazarusbounty.com/llms-full.txt"))))
+    st.markdown("답안지 주소 목록은 이용 조건을 찾지 못해 싣지 않았다.")
+    st.caption(f"출발 지갑 두 개: {' / '.join(B['starts'])}")

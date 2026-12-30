@@ -1,21 +1,27 @@
-# 2019년 업비트 해킹 자금 추적기
+# 거래소 해킹 자금 추적기
+
+업비트(2019)와 바이비트(2025)에서 도난당한 이더가 어디까지 갔는지 공개 장부로 따라간 기록
 
 **앱 바로 열기: https://upbit-hack-tracer.streamlit.app/**
 
-2019년 11월 업비트에서 사라진 342,000 ETH가 어디까지 갔는지 이더리움 공개 장부로 따라간 기록이다. 미리 적어 둔 기준으로 추적 코드를 한 번만 시험하고, 그 결과를 화면으로 보여준다.
+2019년 업비트 해킹으로 추적 방법을 만들었고, 2025년 바이비트 해킹에 그 방법을 한 번 더 써 봤다. 두 번 모두 합격 기준을 먼저 정하고 진짜 시험은 한 번만 했다. 두 사건 모두 기준을 통과했지만, 답안지가 완벽한 정답은 아니라서 추적이 정확하다는 증명은 아니다.
 
 > **여기 나온 주소의 주인이 범인이라는 뜻이 아니다.** 장부에는 도난이라는 표시가 없고, 규칙으로 계산한 추정이다.
 
+## 업비트
+
+2019년 11월 업비트에서 사라진 342,000 ETH가 어디까지 갔는지 이더리움 공개 장부로 따라간 기록이다. 미리 적어 둔 기준으로 추적 코드를 한 번만 시험하고, 그 결과를 화면으로 보여준다.
+
 ![한눈에 탭](screenshots/tab1.png)
 
-## 결과
+### 결과
 
 - 판정은 **합격**이다. 다만 답안지 찾기는 1개 차이로 통과했다.
 - 보안 회사가 훔친 돈이 닿았다고 주장한 거래소 주소(답안지) 25개 중 14개를 찾았다. 필요한 수는 13개였다.
 - 같은 때 큰돈을 받은 비교 지갑 20개 모두보다 답안지 주소를 많이 찾았다. 필요한 수는 19개였다.
 - 돈의 27.5%는 거래 상대가 1,000곳 이상인 큰 주소(거래소 등)에 닿았고, 68.1%는 열 번째 지갑까지 가서 추적을 멈췄다. 섞인 비율만큼(haircut) 기준이다.
 
-## 한계
+### 한계
 
 - 답안지 찾기는 필요한 수를 1개 차이로 넘었다.
 - 찾은 14개에 닿은 돈을 단순히 더하면 따라간 돈의 약 0.4%다. 답안지를 찾았다는 것이 돈의 대부분을 찾았다는 뜻은 아니다.
@@ -26,7 +32,7 @@
 
 나머지 주의할 점은 앱의 "방법과 한계" 탭에 있다.
 
-## 방법
+### 방법
 
 훔친 돈이 다른 돈과 섞이면 나가는 돈 중 얼마가 훔친 돈인지 정답이 없다. 그래서 세 규칙으로 계산했다.
 
@@ -54,6 +60,47 @@
 
 멈추는 규칙은 첫 지갑을 본 뒤, 그다음 지갑을 보기 전에 정했다. 잠근 파일 4개의 지문(sha256)은 `results/final/lock.txt`에, 규칙 전체는 `test_rules.md`에 있다.
 
+### 출처
+
+- 거래 자료: https://registry.opendata.aws/aws-public-blockchain/
+- 답안지: https://medium.com/sentinel-protocol/identifying-exchanges-affected-by-stolen-upbit-eth-41e6e5db6962
+- 첫 갈래 대조: https://bitquery.io/blog/upbit-hack-crypto-money-laundering
+- 추적 규칙: https://arxiv.org/pdf/1906.05754
+- 북한 소행이라는 경찰 발표(보도): https://www.theblock.co/post/327555/north-korea-stole-342k-eth-in-2019-upbit-hack
+
+## 바이비트
+
+![두 번째 사건: 바이비트 탭](screenshots/bybit.png)
+
+### 결과
+
+- 판정은 **합격**이다.
+- 답안지 11,825개 중 10,961개(92.7%)를 찾았다. 필요한 수는 5,913개였다.
+- 비교 지갑 20개 모두보다 답안지 주소를 많이 찾았다. 필요한 수는 19개였다.
+- 돈의 95.6%가 큰 주소에 도착했다. 섞인 비율만큼(haircut) 기준이다.
+
+### 한계
+
+- 답안지를 만든 방법을 모른다. 답안지도 돈의 흐름을 따라가 만든 목록이라면 많이 겹치는 것이 당연하다.
+- 비교 지갑이 찾은 수가 모두 0개이고, 12개는 고른 거래가 1,000건이 안 되는 약한 상대였다.
+- 큰 주소 뒤로 돈이 어디로 갔는지 모른다.
+- 두 사건의 자료 기간이 다르다. 업비트는 217일, 바이비트는 12일이라 비율을 그대로 비교하기 어렵다.
+- 못 찾은 답안지 주소 864개 중 843개는 이더를 직접 받았는데도 놓쳤다. 이유는 모른다.
+
+### 코드와 규칙
+
+`bybit/` 폴더에 합격 기준(`criteria.md`), 규칙(`test_rules.md`), 시험에 쓴 코드, 잠근 파일의 지문(`lock.txt`), 판정(`verdict.md`)을 그대로 넣었다. 이 파일들에 나오는 "정답지"는 답안지, "큰 가게"는 큰 주소, "tracer2 폴더"는 시험을 한 폴더를 뜻한다.
+
+답안지와 거래 자료가 없어서 이 폴더만으로 시험을 다시 할 수는 없다.
+
+### 출처
+
+- 거래 자료: https://registry.opendata.aws/aws-public-blockchain/
+- 출발 지갑과 첫 갈래: https://slowmist.medium.com/slowmist-hacker-techniques-and-questions-behind-bybits-nearly-1-5-billion-theft-09f0b59da2e2
+- 답안지 안내 문서: https://docs.lazarusbounty.com/llms-full.txt
+
+답안지 주소 목록은 이용 조건을 찾지 못해 싣지 않았다.
+
 ## 앱을 여는 방법
 
 이 폴더에서 아래를 차례로 실행한다. Python 3.11에서 확인했다.
@@ -74,13 +121,5 @@ streamlit run app.py --server.address 127.0.0.1
 - `build_dashboard_data.py`로 화면 자료를 다시 만들 수 없다. 앱은 이미 만든 `dashboard_data/`로 열린다.
 - 화면 자료 검사(`tests/test_dashboard.py`) 중 이 파일들이 필요한 검사는 이유를 보여주고 건너뛴다.
 - 비교 지갑 20개로 어떤 주소를 골랐는지 이 폴더만으로는 확인할 수 없다.
-
-## 출처
-
-- 거래 자료: https://registry.opendata.aws/aws-public-blockchain/
-- 답안지: https://medium.com/sentinel-protocol/identifying-exchanges-affected-by-stolen-upbit-eth-41e6e5db6962
-- 첫 갈래 대조: https://bitquery.io/blog/upbit-hack-crypto-money-laundering
-- 추적 규칙: https://arxiv.org/pdf/1906.05754
-- 북한 소행이라는 경찰 발표(보도): https://www.theblock.co/post/327555/north-korea-stole-342k-eth-in-2019-upbit-hack
 
 이 프로젝트의 코드와 글은 AI(Claude)의 도움을 받아 만들었다.

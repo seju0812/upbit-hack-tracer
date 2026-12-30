@@ -71,9 +71,10 @@ def test_flows_add_up():
 
 
 def test_small_and_private():
-    files = list(DASH.iterdir())
+    files = [p for p in DASH.rglob("*") if p.is_file()]
     assert sum(p.stat().st_size for p in files) <= 5_000_000
-    allowed = {S["upbit"], S["first"], *(r["address"] for r in rows(DASH / "answers.csv"))}
+    allowed = {S["upbit"], S["first"], *(r["address"] for r in rows(DASH / "answers.csv")),
+               *json.loads((DASH / "bybit/summary.json").read_text(encoding="utf-8"))["starts"]}
     text = "".join(p.read_text(encoding="utf-8") for p in files)
     assert set(re.findall(r"0x[0-9a-f]{40}(?![0-9a-f])", text)) <= allowed      # 중간 지갑과 비교 지갑의 전체 주소는 없음
 
