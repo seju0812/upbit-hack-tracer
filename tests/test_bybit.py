@@ -3,6 +3,8 @@ import csv
 import hashlib
 import json
 import re
+import subprocess
+import tarfile
 from pathlib import Path
 
 import duckdb
@@ -10,14 +12,15 @@ import pytest
 from streamlit.testing.v1 import AppTest
 
 ROOT = Path(__file__).resolve().parents[1]
-OLD, FINAL = ROOT.parent / "public", ROOT.parent / "tracer2/results/final"
+FINAL = ROOT.parent / "tracer2/results/final"
+REPO = next((p for p in (ROOT, ROOT.parent / "public") if (p / ".git").exists()), None)
 E = 10 ** 18
 B = json.loads((ROOT / "dashboard_data/bybit/summary.json").read_text(encoding="utf-8"))
 rows = lambda p: list(csv.DictReader(open(p, encoding="utf-8")))
 HOPS = [int(r["found"]) for r in rows(ROOT / "dashboard_data/bybit/hops.csv")]
 needs_final = pytest.mark.skipif(not (FINAL / "verdict.md").exists(), reason="tracer2의 결과는 공개 폴더에 없음")
-needs_old = pytest.mark.skipif(not (OLD / "app.py").exists(), reason="비교할 이전 폴더가 없음")
-LINE = "앞의 다섯 탭은 2019년 업비트 사건이고, 바이비트는 마지막 탭에 있다."
+needs_old = pytest.mark.skipif(REPO is None, reason="비교할 git 기록이 없음")
+LINE = "앞의 다섯 탭은 2019년 업비트 사건이고, 바이비트는 여섯 번째 탭에 있다."
 # 공개 글에 나온 주소: 출발 지갑 두 개, 바이비트 지갑, 둘째 지갑에 보낸 주소
 PUBLIC = {*B["starts"], "0x1db92e2eebc8e0c075a02bea49a2935bcd2dfcf4", "0xa4b2fd68593b6f34e51cb9edb66e71c1b4ab449e"}
 ADDRESS = re.compile(r"0x[0-9a-f]{40}(?![0-9a-f])")
@@ -38,6 +41,15 @@ def body(e):
     return next((getattr(p, k) for k in ("body", "spec") if getattr(p, k, "")), None) or re.sub(r'id: "\$\$ID-[^"]*"', "", str(p))      # 폴더마다 다른 자동 번호는 뺌
 
 
+def at_commit(commit, folder):
+    """그 커밋의 파일을 임시 폴더에 풀어 놓음. git 기록은 읽기만 함."""
+    pack = folder / "old.tar"
+    subprocess.run(["git", "-C", str(REPO), "archive", "-o", str(pack), commit], check=True)
+    with tarfile.open(pack) as t:
+        t.extractall(folder / "old")
+    return folder / "old"
+
+
 def run(folder):
     app = AppTest.from_file(str(folder / "app.py"), default_timeout=60).run()
     assert not app.exception
@@ -55,9 +67,11 @@ def page(app):
 
 
 @needs_old
-def test_first_five_tabs_unchanged(app):
+def test_first_five_tabs_unchanged(app, tmp_path):
+    """탭이 5개이던 마지막 커밋 ba9ae7e와 비교."""
+    OLD = at_commit("ba9ae7e", tmp_path)
     before = run(OLD)
-    assert [t.label for t in app.tabs] == [t.label for t in before.tabs] + ["두 번째 사건: 바이비트"] and len(before.tabs) == 5
+    assert [t.label for t in app.tabs] == [t.label for t in before.tabs] + ["두 번째 사건: 바이비트", "다른 시험: 싼 코인"] and len(before.tabs) == 5
     for a, b in zip(app.tabs, before.tabs):
         new, old = list(walk(a)), list(walk(b))
         if a.label == "한눈에":      # 맨 위에 더한 안내 한 줄
@@ -162,7 +176,7 @@ def test_bybit_folder_is_what_was_locked():
 def test_titles_and_readme(app):
     title, readme = "거래소 해킹 자금 추적기", (ROOT / "README.md").read_text(encoding="utf-8")
     assert app.title[0].value == title and readme.startswith(f"# {title}\n") and f'page_title="{title}"' in (ROOT / "app.py").read_text(encoding="utf-8")
-    assert re.findall(r"^## (.*)", readme, re.M) == ["업비트", "바이비트", "앱을 여는 방법"]
+    assert re.findall(r"^## (.*)", readme, re.M) == ["업비트", "바이비트", "다른 시험: 싼 코인", "앱을 여는 방법"]
     share = 100 * int(B["wei"]["hub"]) / int(B["wei"]["total"])
     for x in (f"{B['left']:,}개 중 {B['found']:,}개({100 * B['found'] / B['left']:.1f}%)", f"필요한 수는 {B['need']:,}개", f"돈의 {share:.1f}%가 큰 주소에", f"{B['weak']}개는 고른 거래가",
               f"{B['missed']}개 중 {B['missed'] - B['never_received']}개는", "이 폴더만으로 시험을 다시 할 수는 없다", "이용 조건을 찾지 못해 싣지 않았다", "AI(Claude)의 도움", "upbit-hack-tracer.streamlit.app"):

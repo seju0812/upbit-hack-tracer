@@ -157,10 +157,10 @@ def flow_chart(rows, height, key, columns):
 st.title("거래소 해킹 자금 추적기")
 st.markdown("업비트(2019)와 바이비트(2025)에서 도난당한 이더가 어디까지 갔는지 공개 장부로 따라간 기록")
 st.html("<div class='note'><b>여기 나온 주소의 주인이 범인이라는 뜻이 아니다.</b> 장부에는 도난이라는 표시가 없고, 규칙으로 계산한 추정이다.</div>")
-tabs = st.tabs(["한눈에", "돈의 길", "규칙을 바꾸면", "시험 결과", "방법과 한계", "두 번째 사건: 바이비트"])
+tabs = st.tabs(["한눈에", "돈의 길", "규칙을 바꾸면", "시험 결과", "방법과 한계", "두 번째 사건: 바이비트", "다른 시험: 싼 코인"])
 
 with tabs[0]:
-    st.markdown("앞의 다섯 탭은 2019년 업비트 사건이고, 바이비트는 마지막 탭에 있다.")
+    st.markdown("앞의 다섯 탭은 2019년 업비트 사건이고, 바이비트는 여섯 번째 탭에 있다.")
     st.html(f"""<div class='cards'>
       <div class='card'><span>따라간 돈</span><b>{S['stolen_eth']:,} ETH</b><span>ETH는 이더리움의 돈 단위</span></div>
       <div class='card'><span>답안지 {S['answers']}개 중</span><b>{S['found']['haircut']}개 찾음</b><span>필요 {S['need_found']}개</span></div>
@@ -415,3 +415,63 @@ with tabs[5]:
         ("답안지 안내 문서", "https://docs.lazarusbounty.com/llms-full.txt"))))
     st.markdown("답안지 주소 목록은 이용 조건을 찾지 못해 싣지 않았다.")
     st.caption(f"출발 지갑 두 개: {' / '.join(B['starts'])}")
+
+# ---------- 다른 시험: 싼 코인 ----------
+with tabs[6]:
+    F = json.loads((DATA / "fee_value" / "summary.json").read_text(encoding="utf-8"))
+    f1, f2, f3 = F["test1"], F["test2"], F["test3"]
+    pct = lambda v, d=2: f"{v:+.{d}f}%"
+    month = lambda t: f"{t[:4]}년 {int(t[5:])}월"
+    link = lambda u: f"[{u}]({u})"
+
+    st.html(f"<div class='big'>{F['verdict']}. 앱에 남는 몫에 비해 싼 코인이 더 오른다고 말할 근거가 부족했다.</div>")
+    st.markdown("앞의 여섯 탭에 나온 해킹 추적과는 다른 시험이다.")
+
+    st.header("질문")
+    st.markdown("앱에 남는 수수료 몫에 비해 값이 싼 코인이, 다음 한 달에 더 많이 올랐을까?")
+
+    st.header("기준 3개의 결과")
+    st.markdown("셋을 모두 통과해야 합격이다. 숫자는 싼 쪽의 수익률에서 비싼 쪽의 수익률을 뺀 차이의 달 평균이다.")
+    mark = [("✓ " if x["result"] == "통과" else "✗ ") + x["result"] for x in (f1, f2, f3)]
+    table(["기준", "결과", "통과 여부"], [
+        ["1. 비용을 뺀 차이가 0보다 크고, 운으로 보기 어려운가", f"달 평균 {pct(f1['mean_pct'])}<br>t값 {f1['t']} (필요 {f1['need_t']})", mark[0]],
+        ["2. 비용을 뺀 차이가 앞 절반과 뒤 절반에서 모두 0보다 큰가",
+         f"앞 {f2['half_months']}달 {pct(f2['front_pct'])}<br>뒤 {f2['half_months']}달 {pct(f2['back_pct'], 3)}", mark[1]],
+        ["3. 모멘텀(최근 오른 정도)과 코인 크기의 영향을 빼고, 비용까지 빼도 0보다 큰가",
+         f"비용을 뺀 뒤 {pct(f3['after_cost_pct'])}<br>빼기 전 {pct(f3['before_cost_pct'])}", mark[2]]], ["", "", "w"])
+    st.caption("t값은 운으로 보기 어려운 정도다. 클수록 운으로 보기 어렵다.")
+
+    st.header("평균이 플러스인데도 믿지 않은 이유")
+    st.markdown(f"- 한 달이 차이의 대부분을 만들었다. 차이를 모두 더한 값의 {F['top_month_share']}이 {month(F['top_month'])} 한 달에서 나왔다. "
+                f"이것은 비용을 뺀 차이로 센 값이고, 비용을 빼기 전으로 세면 약 {F['top_month_share_before_cost_pct']}%다. "
+                f"싼 쪽이 이긴 달은 {F['months']}달 중 {F['cheap_won_months']}달이다.\n"
+                f"- 뒤 절반은 {pct(f2['back_pct'], 3)}로 거의 0이다.\n"
+                f"- 모멘텀과 코인 크기의 영향, 비용을 빼면 남는 게 없다({pct(f3['after_cost_pct'])}).\n"
+                f"- 싼 쪽도 평균으로는 돈을 잃었다. 비용을 뺀 달 평균은 싼 쪽이 {pct(F['cheap_after_cost_pct'])}, 비싼 쪽이 {pct(F['rich_after_cost_pct'])}다. "
+                f"이 둘을 그냥 빼면 {F['plain_gap_pct']:.2f}%로, 표의 {f1['mean_pct']:.2f}%와 다르다. "
+                "표의 차이는 싼 쪽을 사고 비싼 쪽을 파는 것으로 보고, 양쪽의 거래비용을 모두 손해로 뺀 값이기 때문이다.")
+
+    st.header("시험한 방법")
+    st.markdown(f"- 기간은 {month(F['period'][0])}부터 {month(F['period'][1])}까지 {F['months']}달이고, 코인은 달마다 {F['coins'][0]}개에서 {F['coins'][1]}개였다.\n"
+                "- 매달 1일에 [최근 90일에 앱에 남은 몫 ÷ 시가총액]으로 줄 세워, 싼 절반과 비싼 절반의 다음 한 달을 비교했다. 시가총액은 시장에 풀린 코인을 모두 합한 값이다.\n"
+                "- 자료가 늦게 나오는 것을 생각해 8일 전까지의 수수료만 썼다.\n"
+                f"- 거래비용은 살 때와 팔 때 0.3%씩으로 가정했다. 차이에서 뺀 비용은 달 평균 {F['cost_pct']:.2f}%다.\n"
+                f"- 수익률을 보기 전에 기준을 잠그고, 진짜 시험은 {'한' if F['runs'] == 1 else F['runs']} 번만 돌렸다.")
+    table(["한 일", "시각"], [["기준을 잠금", F["criteria_locked"]], ["코드와 자료를 처음 잠금", F["code_first_locked"]],
+                             ["코인 명단을 고친 뒤 다시 잠금", F["code_locked"]], ["결과를 처음 봄", F["published"]]], ["", "n"])
+    st.caption("한국 시간이다. 잠근다는 것은 결과를 보기 전에 정해 두고 바꾸지 않는다는 뜻이다.")
+
+    st.header("약점")
+    st.markdown("- 수수료 기록은 나중에 고쳐질 수 있다.\n"
+                "- 자료에 처음부터 없던 망한 코인은 빠져 있다.\n"
+                f"- {F['months']}달뿐이라 운의 영향이 크다.\n"
+                "- 기준을 잠근 뒤 수익률을 보기 전에 코인 명단의 실수를 고쳤다.\n"
+                "- 주제, 기준, 규칙은 AI의 제안을 듣고 사람이 골랐고 코드는 AI가 썼다. AI는 비슷한 논문이 있다는 것을 알고 있었다.\n"
+                "- 불합격이 \"효과가 없다\"는 증명은 아니다.")
+
+    st.caption(f"[Data: DefiLlama](https://defillama.com)({link('https://defillama.com')}, 앱 수수료). "
+               f"시가총액은 Coin Metrics({link('https://github.com/coinmetrics/data')}, CC BY-NC 4.0), "
+               f"가격은 Binance Vision({link('https://data.binance.vision')}, CC BY-NC-SA 4.0). "
+               "원자료를 가공해 계산한 결과이고, 원자료는 싣지 않았다. "
+               f"이 탭의 결과와 글은 CC BY-NC-SA 4.0({link('https://creativecommons.org/licenses/by-nc-sa/4.0/')})으로 공유한다. "
+               "이 라이선스는 DefiLlama의 자료에는 적용되지 않는다. 비상업용이다. 세 회사가 이 프로젝트를 보증하거나 함께한 것은 아니다. 투자 권유가 아니다.")
